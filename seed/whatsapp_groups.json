@@ -1,0 +1,48 @@
+{
+ "customerGroups": {
+  "Silk Road Motors": [
+   "Demo Georgia/ Silk Road Motors"
+  ],
+  "Caucasus Auto Import": [
+   "Demo Georgia/ Caucasus Auto Import"
+  ],
+  "Baku Car Hub": [
+   "Demo Azerbaijan/ Baku Car Hub"
+  ],
+  "Ararat Vehicles LLC": [
+   "Demo Armenia/ Ararat Vehicles LLC"
+  ],
+  "Tbilisi Auto Group": [
+   "Demo Georgia/ Tbilisi Auto Group"
+  ],
+  "Ganja Motors": [
+   "Demo Azerbaijan/ Ganja Motors"
+  ],
+  "Almaty Car Trade": [
+   "Demo Kazakhstan/ Almaty Car Trade"
+  ],
+  "Kutaisi Dealers": [
+   "Demo Georgia/ Kutaisi Dealers"
+  ],
+  "Yerevan Import Co": [
+   "Demo Armenia/ Yerevan Import Co"
+  ],
+  "Batumi Auto Line": [
+   "Demo Georgia/ Batumi Auto Line"
+  ],
+  "Sumgait Car Center": [
+   "Demo Azerbaijan/ Sumgait Car Center"
+  ],
+  "Tashkent Auto Link": [
+   "Demo Uzbekistan/ Tashkent Auto Link"
+  ]
+ },
+ "internalGroups": [
+  "Customer Desk",
+  "Damage Desk",
+  "Dispatch Desk",
+  "Export Desk",
+  "Finance Desk",
+  "Title Desk"
+ ]
+}

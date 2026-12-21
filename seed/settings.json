@@ -1,0 +1,14 @@
+{
+ "customCaseTypes": [],
+ "customRoutes": [],
+ "followupCadence": {
+  "default": 3,
+  "Load Plan": 1,
+  "Pickup Request": 1
+ },
+ "storage": {
+  "freeBusinessDays": 3,
+  "dailyRate": 0.0,
+  "holidays": []
+ }
+}

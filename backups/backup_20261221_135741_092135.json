@@ -1,0 +1,3689 @@
+{
+  "customers": {
+    "Silk Road Motors": {
+      "region": "Georgia",
+      "groups": [
+        "Demo Georgia/ Silk Road Motors"
+      ],
+      "tags": [],
+      "createdAt": "2026-10-02T09:27:28.000Z",
+      "vehicles": {
+        "2DEG0D9P4F43ESF4D": {
+          "vin": "2DEG0D9P4F43ESF4D",
+          "container": "",
+          "createdAt": "2026-10-02T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0001",
+              "numericId": 1,
+              "type": "Load Plan",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Export Desk",
+              "details": "When will this car be loaded into a container? 3ESF4D (HYUNDAI SONATA)",
+              "fees": [],
+              "vin": "2DEG0D9P4F43ESF4D",
+              "vins": [
+                "2DEG0D9P4F43ESF4D"
+              ],
+              "custName": "Silk Road Motors",
+              "stepIndex": 1,
+              "createdAt": "2026-10-15T21:42:23.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-10-16T00:42:23.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-10-16T00:42:23.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-10-16T00:42:23.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-10-15T21:42:23.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0002",
+              "numericId": 2,
+              "type": "Payment/Finance",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "High",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Finance Desk",
+              "details": "Please confirm you received our payment for this VIN. 3ESF4D (BMW X5)",
+              "fees": [],
+              "vin": "2DEG0D9P4F43ESF4D",
+              "vins": [
+                "2DEG0D9P4F43ESF4D"
+              ],
+              "custName": "Silk Road Motors",
+              "stepIndex": 1,
+              "createdAt": "2026-11-12T07:20:02.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-11-14T09:20:02.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-11-14T09:20:02.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-11-14T09:20:02.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-11-12T07:20:02.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0003",
+              "numericId": 3,
+              "type": "Pickup Request",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Dispatch Desk",
+              "details": "Car is paid, please arrange pickup from the auction yard. 3ESF4D (MERCEDES C300)",
+              "fees": [],
+              "vin": "2DEG0D9P4F43ESF4D",
+              "vins": [
+                "2DEG0D9P4F43ESF4D"
+              ],
+              "custName": "Silk Road Motors",
+              "stepIndex": 1,
+              "createdAt": "2026-12-13T20:35:30.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-12-13T23:35:30.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-12-13T23:35:30.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-12-13T23:35:30.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-12-13T20:35:30.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-02T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN 2DEG0D9P4F43ESF4D added"
+            },
+            {
+              "time": "2026-10-15T21:42:23.000Z",
+              "type": "New Case",
+              "text": "Load Plan -> Export Desk [CRM-DEMO0001]"
+            },
+            {
+              "time": "2026-11-12T07:20:02.000Z",
+              "type": "New Case",
+              "text": "Payment/Finance -> Finance Desk [CRM-DEMO0002]"
+            },
+            {
+              "time": "2026-12-13T20:35:30.000Z",
+              "type": "New Case",
+              "text": "Pickup Request -> Dispatch Desk [CRM-DEMO0003]"
+            }
+          ]
+        },
+        "P84X660W5MSFW8Y5V": {
+          "vin": "P84X660W5MSFW8Y5V",
+          "container": "",
+          "createdAt": "2026-10-02T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0004",
+              "numericId": 4,
+              "type": "Load Plan",
+              "status": "Open",
+              "state": "new",
+              "priority": "Normal",
+              "followUpDate": "2026-12-23T09:27",
+              "wakeAt": "2026-12-23T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Export Desk",
+              "details": "When will this car be loaded into a container? FW8Y5V (BMW X5)",
+              "fees": [],
+              "vin": "P84X660W5MSFW8Y5V",
+              "vins": [
+                "P84X660W5MSFW8Y5V"
+              ],
+              "custName": "Silk Road Motors",
+              "stepIndex": 1,
+              "createdAt": "2026-12-12T20:21:55.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-12-12T20:21:55.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-12-12T20:21:55.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-12-12T20:21:55.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0005",
+              "numericId": 5,
+              "type": "General Inquiry",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Urgent",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Customer Desk",
+              "details": "What is the current transit time to Poti? FW8Y5V (HONDA ACCORD)",
+              "fees": [],
+              "vin": "P84X660W5MSFW8Y5V",
+              "vins": [
+                "P84X660W5MSFW8Y5V"
+              ],
+              "custName": "Silk Road Motors",
+              "stepIndex": 1,
+              "createdAt": "2026-10-26T21:51:26.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-10-27T17:51:26.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-10-27T17:51:26.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-10-27T17:51:26.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-10-26T21:51:26.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0006",
+              "numericId": 6,
+              "type": "Load Plan",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Urgent",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Export Desk",
+              "details": "When will this car be loaded into a container? FW8Y5V (KIA OPTIMA)",
+              "fees": [],
+              "vin": "P84X660W5MSFW8Y5V",
+              "vins": [
+                "P84X660W5MSFW8Y5V"
+              ],
+              "custName": "Silk Road Motors",
+              "stepIndex": 1,
+              "createdAt": "2026-10-16T03:17:01.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-10-16T06:17:01.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-10-16T06:17:01.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-10-16T06:17:01.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-10-16T03:17:01.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-02T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN P84X660W5MSFW8Y5V added"
+            },
+            {
+              "time": "2026-12-12T20:21:55.000Z",
+              "type": "New Case",
+              "text": "Load Plan -> Export Desk [CRM-DEMO0004]"
+            },
+            {
+              "time": "2026-10-26T21:51:26.000Z",
+              "type": "New Case",
+              "text": "General Inquiry -> Customer Desk [CRM-DEMO0005]"
+            },
+            {
+              "time": "2026-10-16T03:17:01.000Z",
+              "type": "New Case",
+              "text": "Load Plan -> Export Desk [CRM-DEMO0006]"
+            }
+          ]
+        }
+      },
+      "interactions": [],
+      "notes": [],
+      "commLog": [],
+      "rating": "",
+      "payments": []
+    },
+    "Caucasus Auto Import": {
+      "region": "Georgia",
+      "groups": [
+        "Demo Georgia/ Caucasus Auto Import"
+      ],
+      "tags": [],
+      "createdAt": "2026-09-07T09:27:28.000Z",
+      "vehicles": {
+        "ZB6ZLH8D8VJS228FL": {
+          "vin": "ZB6ZLH8D8VJS228FL",
+          "container": "",
+          "createdAt": "2026-09-07T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0007",
+              "numericId": 7,
+              "type": "Damage Claim",
+              "status": "Open",
+              "state": "waiting_internal",
+              "priority": "Urgent",
+              "followUpDate": "2026-12-21T09:27",
+              "wakeAt": "2026-12-21T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Damage Desk",
+              "details": "Car arrived with a broken headlight, photos attached in group. S228FL (CHEVROLET MALIBU)",
+              "fees": [],
+              "vin": "ZB6ZLH8D8VJS228FL",
+              "vins": [
+                "ZB6ZLH8D8VJS228FL"
+              ],
+              "custName": "Caucasus Auto Import",
+              "stepIndex": 1,
+              "createdAt": "2026-11-12T14:56:09.000Z",
+              "createdBy": "Demo Admin",
+              "updatedAt": "2026-11-12T14:56:09.000Z",
+              "updatedBy": "Demo Admin",
+              "assignedTo": "",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-11-12T14:56:09.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Demo Admin",
+                  "at": "2026-11-12T14:56:09.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0008",
+              "numericId": 8,
+              "type": "Damage Claim",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Damage Desk",
+              "details": "Car arrived with a broken headlight, photos attached in group. S228FL (LEXUS RX 350)",
+              "fees": [],
+              "vin": "ZB6ZLH8D8VJS228FL",
+              "vins": [
+                "ZB6ZLH8D8VJS228FL"
+              ],
+              "custName": "Caucasus Auto Import",
+              "stepIndex": 1,
+              "createdAt": "2026-10-15T07:21:40.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-10-15T13:21:40.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-10-15T13:21:40.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-10-15T13:21:40.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-10-15T07:21:40.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-09-07T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN ZB6ZLH8D8VJS228FL added"
+            },
+            {
+              "time": "2026-11-12T14:56:09.000Z",
+              "type": "New Case",
+              "text": "Damage Claim -> Damage Desk [CRM-DEMO0007]"
+            },
+            {
+              "time": "2026-10-15T07:21:40.000Z",
+              "type": "New Case",
+              "text": "Damage Claim -> Damage Desk [CRM-DEMO0008]"
+            }
+          ]
+        },
+        "MTVAK30X69D62222G": {
+          "vin": "MTVAK30X69D62222G",
+          "container": "",
+          "createdAt": "2026-09-07T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0009",
+              "numericId": 9,
+              "type": "Damage Claim",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "High",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Damage Desk",
+              "details": "Car arrived with a broken headlight, photos attached in group. 62222G (MERCEDES C300)",
+              "fees": [],
+              "vin": "MTVAK30X69D62222G",
+              "vins": [
+                "MTVAK30X69D62222G"
+              ],
+              "custName": "Caucasus Auto Import",
+              "stepIndex": 1,
+              "createdAt": "2026-12-16T19:58:34.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-12-17T01:58:34.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-12-17T01:58:34.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-12-17T01:58:34.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-12-16T19:58:34.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0010",
+              "numericId": 10,
+              "type": "Payment/Finance",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Finance Desk",
+              "details": "Please confirm you received our payment for this VIN. 62222G (HYUNDAI SONATA)",
+              "fees": [],
+              "vin": "MTVAK30X69D62222G",
+              "vins": [
+                "MTVAK30X69D62222G"
+              ],
+              "custName": "Caucasus Auto Import",
+              "stepIndex": 1,
+              "createdAt": "2026-12-13T21:45:03.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-12-14T17:45:03.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-12-14T17:45:03.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-12-14T17:45:03.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-12-13T21:45:03.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-09-07T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN MTVAK30X69D62222G added"
+            },
+            {
+              "time": "2026-12-16T19:58:34.000Z",
+              "type": "New Case",
+              "text": "Damage Claim -> Damage Desk [CRM-DEMO0009]"
+            },
+            {
+              "time": "2026-12-13T21:45:03.000Z",
+              "type": "New Case",
+              "text": "Payment/Finance -> Finance Desk [CRM-DEMO0010]"
+            }
+          ]
+        },
+        "1KTZ07HHX677WFKGY": {
+          "vin": "1KTZ07HHX677WFKGY",
+          "container": "",
+          "createdAt": "2026-09-07T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0011",
+              "numericId": 11,
+              "type": "Release/BL Request",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Export Desk",
+              "details": "Please send the bill of lading so we can release the car. 7WFKGY (BMW X5)",
+              "fees": [],
+              "vin": "1KTZ07HHX677WFKGY",
+              "vins": [
+                "1KTZ07HHX677WFKGY"
+              ],
+              "custName": "Caucasus Auto Import",
+              "stepIndex": 1,
+              "createdAt": "2026-11-17T14:43:05.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-11-17T20:43:05.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-11-17T20:43:05.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-11-17T20:43:05.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-11-17T14:43:05.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0012",
+              "numericId": 12,
+              "type": "Payment/Finance",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "High",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Finance Desk",
+              "details": "Please confirm you received our payment for this VIN. 7WFKGY (FORD ESCAPE)",
+              "fees": [],
+              "vin": "1KTZ07HHX677WFKGY",
+              "vins": [
+                "1KTZ07HHX677WFKGY"
+              ],
+              "custName": "Caucasus Auto Import",
+              "stepIndex": 1,
+              "createdAt": "2026-10-29T04:49:42.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-10-29T07:49:42.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-10-29T07:49:42.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-10-29T07:49:42.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-10-29T04:49:42.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0013",
+              "numericId": 13,
+              "type": "Receiver Name Change",
+              "status": "Open",
+              "state": "waiting_internal",
+              "priority": "Normal",
+              "followUpDate": "2026-12-20T09:27",
+              "wakeAt": "2026-12-20T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Export Desk",
+              "details": "Change the receiver name to our new company please. 7WFKGY (HYUNDAI SONATA)",
+              "fees": [],
+              "vin": "1KTZ07HHX677WFKGY",
+              "vins": [
+                "1KTZ07HHX677WFKGY"
+              ],
+              "custName": "Caucasus Auto Import",
+              "stepIndex": 1,
+              "createdAt": "2026-10-28T04:18:43.000Z",
+              "createdBy": "Demo Admin",
+              "updatedAt": "2026-10-28T04:18:43.000Z",
+              "updatedBy": "Demo Admin",
+              "assignedTo": "",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-10-28T04:18:43.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Demo Admin",
+                  "at": "2026-10-28T04:18:43.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-09-07T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN 1KTZ07HHX677WFKGY added"
+            },
+            {
+              "time": "2026-11-17T14:43:05.000Z",
+              "type": "New Case",
+              "text": "Release/BL Request -> Export Desk [CRM-DEMO0011]"
+            },
+            {
+              "time": "2026-10-29T04:49:42.000Z",
+              "type": "New Case",
+              "text": "Payment/Finance -> Finance Desk [CRM-DEMO0012]"
+            },
+            {
+              "time": "2026-10-28T04:18:43.000Z",
+              "type": "New Case",
+              "text": "Receiver Name Change -> Export Desk [CRM-DEMO0013]"
+            }
+          ]
+        }
+      },
+      "interactions": [],
+      "notes": [],
+      "commLog": [],
+      "rating": "",
+      "payments": []
+    },
+    "Baku Car Hub": {
+      "region": "Azerbaijan",
+      "groups": [
+        "Demo Azerbaijan/ Baku Car Hub"
+      ],
+      "tags": [],
+      "createdAt": "2026-08-31T09:27:28.000Z",
+      "vehicles": {
+        "RN8ZBBU72NZ5Z0FRG": {
+          "vin": "RN8ZBBU72NZ5Z0FRG",
+          "container": "",
+          "createdAt": "2026-08-31T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0014",
+              "numericId": 14,
+              "type": "Carfax Request",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Urgent",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Customer Desk",
+              "details": "Can you send the Carfax report for this car? 5Z0FRG (CHEVROLET MALIBU)",
+              "fees": [],
+              "vin": "RN8ZBBU72NZ5Z0FRG",
+              "vins": [
+                "RN8ZBBU72NZ5Z0FRG"
+              ],
+              "custName": "Baku Car Hub",
+              "stepIndex": 1,
+              "createdAt": "2026-12-07T09:54:34.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-12-09T11:54:34.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-12-09T11:54:34.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-12-09T11:54:34.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-12-07T09:54:34.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-08-31T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN RN8ZBBU72NZ5Z0FRG added"
+            },
+            {
+              "time": "2026-12-07T09:54:34.000Z",
+              "type": "New Case",
+              "text": "Carfax Request -> Customer Desk [CRM-DEMO0014]"
+            }
+          ]
+        },
+        "FH1N7M4Y6262FLLJB": {
+          "vin": "FH1N7M4Y6262FLLJB",
+          "container": "",
+          "createdAt": "2026-08-31T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0015",
+              "numericId": 15,
+              "type": "General Inquiry",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "High",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Customer Desk",
+              "details": "What is the current transit time to Poti? 2FLLJB (FORD ESCAPE)",
+              "fees": [],
+              "vin": "FH1N7M4Y6262FLLJB",
+              "vins": [
+                "FH1N7M4Y6262FLLJB"
+              ],
+              "custName": "Baku Car Hub",
+              "stepIndex": 1,
+              "createdAt": "2026-10-18T20:00:38.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-10-24T16:00:38.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-10-24T16:00:38.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-10-24T16:00:38.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-10-18T20:00:38.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-08-31T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN FH1N7M4Y6262FLLJB added"
+            },
+            {
+              "time": "2026-10-18T20:00:38.000Z",
+              "type": "New Case",
+              "text": "General Inquiry -> Customer Desk [CRM-DEMO0015]"
+            }
+          ]
+        },
+        "JBAGJ4NPXTPV9SXT3": {
+          "vin": "JBAGJ4NPXTPV9SXT3",
+          "container": "",
+          "createdAt": "2026-08-31T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0016",
+              "numericId": 16,
+              "type": "Payment/Finance",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Finance Desk",
+              "details": "Please confirm you received our payment for this VIN. V9SXT3 (BMW X5)",
+              "fees": [],
+              "vin": "JBAGJ4NPXTPV9SXT3",
+              "vins": [
+                "JBAGJ4NPXTPV9SXT3"
+              ],
+              "custName": "Baku Car Hub",
+              "stepIndex": 1,
+              "createdAt": "2026-10-18T14:04:29.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-10-20T16:04:29.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-10-20T16:04:29.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-10-20T16:04:29.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-10-18T14:04:29.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-08-31T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN JBAGJ4NPXTPV9SXT3 added"
+            },
+            {
+              "time": "2026-10-18T14:04:29.000Z",
+              "type": "New Case",
+              "text": "Payment/Finance -> Finance Desk [CRM-DEMO0016]"
+            }
+          ]
+        }
+      },
+      "interactions": [],
+      "notes": [],
+      "commLog": [],
+      "rating": "",
+      "payments": []
+    },
+    "Ararat Vehicles LLC": {
+      "region": "Armenia",
+      "groups": [
+        "Demo Armenia/ Ararat Vehicles LLC"
+      ],
+      "tags": [],
+      "createdAt": "2026-10-13T09:27:28.000Z",
+      "vehicles": {
+        "9B5MAKMK7HDX7GDSN": {
+          "vin": "9B5MAKMK7HDX7GDSN",
+          "container": "",
+          "createdAt": "2026-10-13T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0017",
+              "numericId": 17,
+              "type": "Payment/Finance",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Urgent",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Finance Desk",
+              "details": "Please confirm you received our payment for this VIN. X7GDSN (CHEVROLET MALIBU)",
+              "fees": [],
+              "vin": "9B5MAKMK7HDX7GDSN",
+              "vins": [
+                "9B5MAKMK7HDX7GDSN"
+              ],
+              "custName": "Ararat Vehicles LLC",
+              "stepIndex": 1,
+              "createdAt": "2026-10-28T03:55:11.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-11-02T23:55:11.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-11-02T23:55:11.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-11-02T23:55:11.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-10-28T03:55:11.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0018",
+              "numericId": 18,
+              "type": "General Inquiry",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Urgent",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Customer Desk",
+              "details": "What is the current transit time to Poti? X7GDSN (BMW X5)",
+              "fees": [],
+              "vin": "9B5MAKMK7HDX7GDSN",
+              "vins": [
+                "9B5MAKMK7HDX7GDSN"
+              ],
+              "custName": "Ararat Vehicles LLC",
+              "stepIndex": 1,
+              "createdAt": "2026-10-14T02:26:53.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-10-14T22:26:53.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-10-14T22:26:53.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-10-14T22:26:53.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-10-14T02:26:53.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-13T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN 9B5MAKMK7HDX7GDSN added"
+            },
+            {
+              "time": "2026-10-28T03:55:11.000Z",
+              "type": "New Case",
+              "text": "Payment/Finance -> Finance Desk [CRM-DEMO0017]"
+            },
+            {
+              "time": "2026-10-14T02:26:53.000Z",
+              "type": "New Case",
+              "text": "General Inquiry -> Customer Desk [CRM-DEMO0018]"
+            }
+          ]
+        },
+        "STN5J3H26XES4EPWH": {
+          "vin": "STN5J3H26XES4EPWH",
+          "container": "",
+          "createdAt": "2026-10-13T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0019",
+              "numericId": 19,
+              "type": "Receiver Name Change",
+              "status": "Open",
+              "state": "in_progress",
+              "priority": "Urgent",
+              "followUpDate": "2026-12-18T09:27",
+              "wakeAt": "2026-12-18T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Export Desk",
+              "details": "Change the receiver name to our new company please. S4EPWH (FORD ESCAPE)",
+              "fees": [],
+              "vin": "STN5J3H26XES4EPWH",
+              "vins": [
+                "STN5J3H26XES4EPWH"
+              ],
+              "custName": "Ararat Vehicles LLC",
+              "stepIndex": 1,
+              "createdAt": "2026-12-10T23:50:33.000Z",
+              "createdBy": "Demo Admin",
+              "updatedAt": "2026-12-10T23:50:33.000Z",
+              "updatedBy": "Demo Admin",
+              "assignedTo": "",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-12-10T23:50:33.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Demo Admin",
+                  "at": "2026-12-10T23:50:33.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-13T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN STN5J3H26XES4EPWH added"
+            },
+            {
+              "time": "2026-12-10T23:50:33.000Z",
+              "type": "New Case",
+              "text": "Receiver Name Change -> Export Desk [CRM-DEMO0019]"
+            }
+          ]
+        },
+        "RL492Y3N5XF0BY65B": {
+          "vin": "RL492Y3N5XF0BY65B",
+          "container": "",
+          "createdAt": "2026-10-13T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0020",
+              "numericId": 20,
+              "type": "Receiver Name Change",
+              "status": "Open",
+              "state": "new",
+              "priority": "High",
+              "followUpDate": "2026-12-18T09:27",
+              "wakeAt": "2026-12-18T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Export Desk",
+              "details": "Change the receiver name to our new company please. 0BY65B (KIA OPTIMA)",
+              "fees": [],
+              "vin": "RL492Y3N5XF0BY65B",
+              "vins": [
+                "RL492Y3N5XF0BY65B"
+              ],
+              "custName": "Ararat Vehicles LLC",
+              "stepIndex": 1,
+              "createdAt": "2026-11-15T00:04:48.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-11-15T00:04:48.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-11-15T00:04:48.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-11-15T00:04:48.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0021",
+              "numericId": 21,
+              "type": "Payment/Finance",
+              "status": "Open",
+              "state": "in_progress",
+              "priority": "Normal",
+              "followUpDate": "2026-12-21T09:27",
+              "wakeAt": "2026-12-21T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Finance Desk",
+              "details": "Please confirm you received our payment for this VIN. 0BY65B (BMW X5)",
+              "fees": [],
+              "vin": "RL492Y3N5XF0BY65B",
+              "vins": [
+                "RL492Y3N5XF0BY65B"
+              ],
+              "custName": "Ararat Vehicles LLC",
+              "stepIndex": 1,
+              "createdAt": "2026-10-18T22:00:25.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-10-18T22:00:25.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-10-18T22:00:25.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-10-18T22:00:25.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-13T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN RL492Y3N5XF0BY65B added"
+            },
+            {
+              "time": "2026-11-15T00:04:48.000Z",
+              "type": "New Case",
+              "text": "Receiver Name Change -> Export Desk [CRM-DEMO0020]"
+            },
+            {
+              "time": "2026-10-18T22:00:25.000Z",
+              "type": "New Case",
+              "text": "Payment/Finance -> Finance Desk [CRM-DEMO0021]"
+            }
+          ]
+        },
+        "98XFUDM42UBFTFRET": {
+          "vin": "98XFUDM42UBFTFRET",
+          "container": "",
+          "createdAt": "2026-10-13T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0022",
+              "numericId": 22,
+              "type": "Carfax Request",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Customer Desk",
+              "details": "Can you send the Carfax report for this car? FTFRET (BMW X5)",
+              "fees": [],
+              "vin": "98XFUDM42UBFTFRET",
+              "vins": [
+                "98XFUDM42UBFTFRET"
+              ],
+              "custName": "Ararat Vehicles LLC",
+              "stepIndex": 1,
+              "createdAt": "2026-12-20T03:20:59.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-12-20T23:20:59.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-12-20T23:20:59.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-12-20T23:20:59.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-12-20T03:20:59.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-13T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN 98XFUDM42UBFTFRET added"
+            },
+            {
+              "time": "2026-12-20T03:20:59.000Z",
+              "type": "New Case",
+              "text": "Carfax Request -> Customer Desk [CRM-DEMO0022]"
+            }
+          ]
+        }
+      },
+      "interactions": [],
+      "notes": [],
+      "commLog": [],
+      "rating": "",
+      "payments": []
+    },
+    "Tbilisi Auto Group": {
+      "region": "Georgia",
+      "groups": [
+        "Demo Georgia/ Tbilisi Auto Group"
+      ],
+      "tags": [],
+      "createdAt": "2026-09-07T09:27:28.000Z",
+      "vehicles": {
+        "HLTDMNWW4V59MUZBT": {
+          "vin": "HLTDMNWW4V59MUZBT",
+          "container": "",
+          "createdAt": "2026-09-07T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0023",
+              "numericId": 23,
+              "type": "Payment/Finance",
+              "status": "Open",
+              "state": "in_progress",
+              "priority": "Normal",
+              "followUpDate": "2026-12-20T09:27",
+              "wakeAt": "2026-12-20T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Finance Desk",
+              "details": "Please confirm you received our payment for this VIN. 9MUZBT (NISSAN ALTIMA)",
+              "fees": [],
+              "vin": "HLTDMNWW4V59MUZBT",
+              "vins": [
+                "HLTDMNWW4V59MUZBT"
+              ],
+              "custName": "Tbilisi Auto Group",
+              "stepIndex": 1,
+              "createdAt": "2026-12-19T18:44:37.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-12-19T18:44:37.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-12-19T18:44:37.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-12-19T18:44:37.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-09-07T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN HLTDMNWW4V59MUZBT added"
+            },
+            {
+              "time": "2026-12-19T18:44:37.000Z",
+              "type": "New Case",
+              "text": "Payment/Finance -> Finance Desk [CRM-DEMO0023]"
+            }
+          ]
+        },
+        "829WPRYN92ZDJAET4": {
+          "vin": "829WPRYN92ZDJAET4",
+          "container": "",
+          "createdAt": "2026-09-07T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0024",
+              "numericId": 24,
+              "type": "Payment/Finance",
+              "status": "Open",
+              "state": "waiting_internal",
+              "priority": "High",
+              "followUpDate": "2026-12-20T09:27",
+              "wakeAt": "2026-12-20T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Finance Desk",
+              "details": "Please confirm you received our payment for this VIN. DJAET4 (TOYOTA CAMRY)",
+              "fees": [],
+              "vin": "829WPRYN92ZDJAET4",
+              "vins": [
+                "829WPRYN92ZDJAET4"
+              ],
+              "custName": "Tbilisi Auto Group",
+              "stepIndex": 1,
+              "createdAt": "2026-12-15T02:04:52.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-12-15T02:04:52.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-12-15T02:04:52.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-12-15T02:04:52.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-09-07T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN 829WPRYN92ZDJAET4 added"
+            },
+            {
+              "time": "2026-12-15T02:04:52.000Z",
+              "type": "New Case",
+              "text": "Payment/Finance -> Finance Desk [CRM-DEMO0024]"
+            }
+          ]
+        }
+      },
+      "interactions": [],
+      "notes": [],
+      "commLog": [],
+      "rating": "",
+      "payments": []
+    },
+    "Ganja Motors": {
+      "region": "Azerbaijan",
+      "groups": [
+        "Demo Azerbaijan/ Ganja Motors"
+      ],
+      "tags": [],
+      "createdAt": "2026-09-23T09:27:28.000Z",
+      "vehicles": {
+        "LU5AT0YX6CWPZMAY1": {
+          "vin": "LU5AT0YX6CWPZMAY1",
+          "container": "",
+          "createdAt": "2026-09-23T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0025",
+              "numericId": 25,
+              "type": "Carfax Request",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Customer Desk",
+              "details": "Can you send the Carfax report for this car? PZMAY1 (KIA OPTIMA)",
+              "fees": [],
+              "vin": "LU5AT0YX6CWPZMAY1",
+              "vins": [
+                "LU5AT0YX6CWPZMAY1"
+              ],
+              "custName": "Ganja Motors",
+              "stepIndex": 1,
+              "createdAt": "2026-12-01T13:27:36.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-12-07T09:27:36.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-12-07T09:27:36.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-12-07T09:27:36.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-12-01T13:27:36.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-09-23T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN LU5AT0YX6CWPZMAY1 added"
+            },
+            {
+              "time": "2026-12-01T13:27:36.000Z",
+              "type": "New Case",
+              "text": "Carfax Request -> Customer Desk [CRM-DEMO0025]"
+            }
+          ]
+        },
+        "FK2C2BWW9FK1X8KVK": {
+          "vin": "FK2C2BWW9FK1X8KVK",
+          "container": "",
+          "createdAt": "2026-09-23T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0026",
+              "numericId": 26,
+              "type": "Value Added Service",
+              "status": "Open",
+              "state": "waiting_internal",
+              "priority": "Normal",
+              "followUpDate": "2026-12-17T09:27",
+              "wakeAt": "2026-12-17T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Customer Desk",
+              "details": "Please put moisture absorbers in the car before loading. 1X8KVK (HONDA ACCORD)",
+              "fees": [],
+              "vin": "FK2C2BWW9FK1X8KVK",
+              "vins": [
+                "FK2C2BWW9FK1X8KVK"
+              ],
+              "custName": "Ganja Motors",
+              "stepIndex": 1,
+              "createdAt": "2026-11-07T05:20:53.000Z",
+              "createdBy": "Demo Admin",
+              "updatedAt": "2026-11-07T05:20:53.000Z",
+              "updatedBy": "Demo Admin",
+              "assignedTo": "",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-11-07T05:20:53.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Demo Admin",
+                  "at": "2026-11-07T05:20:53.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-09-23T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN FK2C2BWW9FK1X8KVK added"
+            },
+            {
+              "time": "2026-11-07T05:20:53.000Z",
+              "type": "New Case",
+              "text": "Value Added Service -> Customer Desk [CRM-DEMO0026]"
+            }
+          ]
+        }
+      },
+      "interactions": [],
+      "notes": [],
+      "commLog": [],
+      "rating": "",
+      "payments": []
+    },
+    "Almaty Car Trade": {
+      "region": "Kazakhstan",
+      "groups": [
+        "Demo Kazakhstan/ Almaty Car Trade"
+      ],
+      "tags": [],
+      "createdAt": "2026-10-21T09:27:28.000Z",
+      "vehicles": {
+        "J0G15DBS8TA6E9FE7": {
+          "vin": "J0G15DBS8TA6E9FE7",
+          "container": "",
+          "createdAt": "2026-10-21T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0027",
+              "numericId": 27,
+              "type": "Load Plan",
+              "status": "Open",
+              "state": "in_progress",
+              "priority": "Urgent",
+              "followUpDate": "2026-12-24T09:27",
+              "wakeAt": "2026-12-24T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Export Desk",
+              "details": "When will this car be loaded into a container? 6E9FE7 (HONDA ACCORD)",
+              "fees": [],
+              "vin": "J0G15DBS8TA6E9FE7",
+              "vins": [
+                "J0G15DBS8TA6E9FE7"
+              ],
+              "custName": "Almaty Car Trade",
+              "stepIndex": 1,
+              "createdAt": "2026-10-23T01:48:22.000Z",
+              "createdBy": "Demo Admin",
+              "updatedAt": "2026-10-23T01:48:22.000Z",
+              "updatedBy": "Demo Admin",
+              "assignedTo": "",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-10-23T01:48:22.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Demo Admin",
+                  "at": "2026-10-23T01:48:22.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0028",
+              "numericId": 28,
+              "type": "Carfax Request",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Customer Desk",
+              "details": "Can you send the Carfax report for this car? 6E9FE7 (MERCEDES C300)",
+              "fees": [],
+              "vin": "J0G15DBS8TA6E9FE7",
+              "vins": [
+                "J0G15DBS8TA6E9FE7"
+              ],
+              "custName": "Almaty Car Trade",
+              "stepIndex": 1,
+              "createdAt": "2026-10-18T13:43:13.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-10-22T07:43:13.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-10-22T07:43:13.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-10-22T07:43:13.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-10-18T13:43:13.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-21T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN J0G15DBS8TA6E9FE7 added"
+            },
+            {
+              "time": "2026-10-23T01:48:22.000Z",
+              "type": "New Case",
+              "text": "Load Plan -> Export Desk [CRM-DEMO0027]"
+            },
+            {
+              "time": "2026-10-18T13:43:13.000Z",
+              "type": "New Case",
+              "text": "Carfax Request -> Customer Desk [CRM-DEMO0028]"
+            }
+          ]
+        },
+        "KYTWJA7D5UGP8VV66": {
+          "vin": "KYTWJA7D5UGP8VV66",
+          "container": "",
+          "createdAt": "2026-10-21T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0029",
+              "numericId": 29,
+              "type": "Load Plan",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Export Desk",
+              "details": "When will this car be loaded into a container? P8VV66 (KIA OPTIMA)",
+              "fees": [],
+              "vin": "KYTWJA7D5UGP8VV66",
+              "vins": [
+                "KYTWJA7D5UGP8VV66"
+              ],
+              "custName": "Almaty Car Trade",
+              "stepIndex": 1,
+              "createdAt": "2026-10-12T17:23:12.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-10-12T20:23:12.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-10-12T20:23:12.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-10-12T20:23:12.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-10-12T17:23:12.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0030",
+              "numericId": 30,
+              "type": "Carfax Request",
+              "status": "Open",
+              "state": "new",
+              "priority": "Normal",
+              "followUpDate": "2026-12-20T09:27",
+              "wakeAt": "2026-12-20T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Customer Desk",
+              "details": "Can you send the Carfax report for this car? P8VV66 (MERCEDES C300)",
+              "fees": [],
+              "vin": "KYTWJA7D5UGP8VV66",
+              "vins": [
+                "KYTWJA7D5UGP8VV66"
+              ],
+              "custName": "Almaty Car Trade",
+              "stepIndex": 1,
+              "createdAt": "2026-12-15T17:31:31.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-12-15T17:31:31.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-12-15T17:31:31.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-12-15T17:31:31.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-21T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN KYTWJA7D5UGP8VV66 added"
+            },
+            {
+              "time": "2026-10-12T17:23:12.000Z",
+              "type": "New Case",
+              "text": "Load Plan -> Export Desk [CRM-DEMO0029]"
+            },
+            {
+              "time": "2026-12-15T17:31:31.000Z",
+              "type": "New Case",
+              "text": "Carfax Request -> Customer Desk [CRM-DEMO0030]"
+            }
+          ]
+        }
+      },
+      "interactions": [],
+      "notes": [],
+      "commLog": [],
+      "rating": "",
+      "payments": []
+    },
+    "Kutaisi Dealers": {
+      "region": "Georgia",
+      "groups": [
+        "Demo Georgia/ Kutaisi Dealers"
+      ],
+      "tags": [],
+      "createdAt": "2026-10-17T09:27:28.000Z",
+      "vehicles": {
+        "T0J9UH0R782BLA852": {
+          "vin": "T0J9UH0R782BLA852",
+          "container": "",
+          "createdAt": "2026-10-17T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0031",
+              "numericId": 31,
+              "type": "Pickup Request",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "High",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Dispatch Desk",
+              "details": "Car is paid, please arrange pickup from the auction yard. BLA852 (CHEVROLET MALIBU)",
+              "fees": [],
+              "vin": "T0J9UH0R782BLA852",
+              "vins": [
+                "T0J9UH0R782BLA852"
+              ],
+              "custName": "Kutaisi Dealers",
+              "stepIndex": 1,
+              "createdAt": "2026-11-22T01:12:52.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-11-22T21:12:52.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-11-22T21:12:52.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-11-22T21:12:52.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-11-22T01:12:52.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0032",
+              "numericId": 32,
+              "type": "Damage Claim",
+              "status": "Open",
+              "state": "in_progress",
+              "priority": "Normal",
+              "followUpDate": "2026-12-21T09:27",
+              "wakeAt": "2026-12-21T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Damage Desk",
+              "details": "Car arrived with a broken headlight, photos attached in group. BLA852 (NISSAN ALTIMA)",
+              "fees": [],
+              "vin": "T0J9UH0R782BLA852",
+              "vins": [
+                "T0J9UH0R782BLA852"
+              ],
+              "custName": "Kutaisi Dealers",
+              "stepIndex": 1,
+              "createdAt": "2026-12-12T14:00:22.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-12-12T14:00:22.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-12-12T14:00:22.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-12-12T14:00:22.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-17T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN T0J9UH0R782BLA852 added"
+            },
+            {
+              "time": "2026-11-22T01:12:52.000Z",
+              "type": "New Case",
+              "text": "Pickup Request -> Dispatch Desk [CRM-DEMO0031]"
+            },
+            {
+              "time": "2026-12-12T14:00:22.000Z",
+              "type": "New Case",
+              "text": "Damage Claim -> Damage Desk [CRM-DEMO0032]"
+            }
+          ]
+        },
+        "1E04UDUG3VKSU49XN": {
+          "vin": "1E04UDUG3VKSU49XN",
+          "container": "",
+          "createdAt": "2026-10-17T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0033",
+              "numericId": 33,
+              "type": "Damage Claim",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Damage Desk",
+              "details": "Car arrived with a broken headlight, photos attached in group. SU49XN (TOYOTA CAMRY)",
+              "fees": [],
+              "vin": "1E04UDUG3VKSU49XN",
+              "vins": [
+                "1E04UDUG3VKSU49XN"
+              ],
+              "custName": "Kutaisi Dealers",
+              "stepIndex": 1,
+              "createdAt": "2026-10-20T06:27:46.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-10-22T08:27:46.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-10-22T08:27:46.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-10-22T08:27:46.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-10-20T06:27:46.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0034",
+              "numericId": 34,
+              "type": "Damage Claim",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Damage Desk",
+              "details": "Car arrived with a broken headlight, photos attached in group. SU49XN (BMW X5)",
+              "fees": [],
+              "vin": "1E04UDUG3VKSU49XN",
+              "vins": [
+                "1E04UDUG3VKSU49XN"
+              ],
+              "custName": "Kutaisi Dealers",
+              "stepIndex": 1,
+              "createdAt": "2026-11-19T12:51:38.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-11-20T08:51:38.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-11-20T08:51:38.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-11-20T08:51:38.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-11-19T12:51:38.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-17T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN 1E04UDUG3VKSU49XN added"
+            },
+            {
+              "time": "2026-10-20T06:27:46.000Z",
+              "type": "New Case",
+              "text": "Damage Claim -> Damage Desk [CRM-DEMO0033]"
+            },
+            {
+              "time": "2026-11-19T12:51:38.000Z",
+              "type": "New Case",
+              "text": "Damage Claim -> Damage Desk [CRM-DEMO0034]"
+            }
+          ]
+        }
+      },
+      "interactions": [],
+      "notes": [],
+      "commLog": [],
+      "rating": "",
+      "payments": []
+    },
+    "Yerevan Import Co": {
+      "region": "Armenia",
+      "groups": [
+        "Demo Armenia/ Yerevan Import Co"
+      ],
+      "tags": [],
+      "createdAt": "2026-10-14T09:27:28.000Z",
+      "vehicles": {
+        "73YVWTT28W72HLLEP": {
+          "vin": "73YVWTT28W72HLLEP",
+          "container": "",
+          "createdAt": "2026-10-14T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0035",
+              "numericId": 35,
+              "type": "Carfax Request",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Urgent",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Customer Desk",
+              "details": "Can you send the Carfax report for this car? 2HLLEP (FORD ESCAPE)",
+              "fees": [],
+              "vin": "73YVWTT28W72HLLEP",
+              "vins": [
+                "73YVWTT28W72HLLEP"
+              ],
+              "custName": "Yerevan Import Co",
+              "stepIndex": 1,
+              "createdAt": "2026-11-12T15:55:57.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-11-18T11:55:57.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-11-18T11:55:57.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-11-18T11:55:57.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-11-12T15:55:57.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0036",
+              "numericId": 36,
+              "type": "Value Added Service",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Customer Desk",
+              "details": "Please put moisture absorbers in the car before loading. 2HLLEP (CHEVROLET MALIBU)",
+              "fees": [],
+              "vin": "73YVWTT28W72HLLEP",
+              "vins": [
+                "73YVWTT28W72HLLEP"
+              ],
+              "custName": "Yerevan Import Co",
+              "stepIndex": 1,
+              "createdAt": "2026-12-07T17:47:36.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-12-07T20:47:36.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-12-07T20:47:36.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-12-07T20:47:36.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-12-07T17:47:36.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0037",
+              "numericId": 37,
+              "type": "Release/BL Request",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Urgent",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Export Desk",
+              "details": "Please send the bill of lading so we can release the car. 2HLLEP (NISSAN ALTIMA)",
+              "fees": [],
+              "vin": "73YVWTT28W72HLLEP",
+              "vins": [
+                "73YVWTT28W72HLLEP"
+              ],
+              "custName": "Yerevan Import Co",
+              "stepIndex": 1,
+              "createdAt": "2026-10-25T15:36:28.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-10-31T11:36:28.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-10-31T11:36:28.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-10-31T11:36:28.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-10-25T15:36:28.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-14T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN 73YVWTT28W72HLLEP added"
+            },
+            {
+              "time": "2026-11-12T15:55:57.000Z",
+              "type": "New Case",
+              "text": "Carfax Request -> Customer Desk [CRM-DEMO0035]"
+            },
+            {
+              "time": "2026-12-07T17:47:36.000Z",
+              "type": "New Case",
+              "text": "Value Added Service -> Customer Desk [CRM-DEMO0036]"
+            },
+            {
+              "time": "2026-10-25T15:36:28.000Z",
+              "type": "New Case",
+              "text": "Release/BL Request -> Export Desk [CRM-DEMO0037]"
+            }
+          ]
+        },
+        "P1UYD8U019PFUS125": {
+          "vin": "P1UYD8U019PFUS125",
+          "container": "",
+          "createdAt": "2026-10-14T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0038",
+              "numericId": 38,
+              "type": "Release/BL Request",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Urgent",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Export Desk",
+              "details": "Please send the bill of lading so we can release the car. FUS125 (MERCEDES C300)",
+              "fees": [],
+              "vin": "P1UYD8U019PFUS125",
+              "vins": [
+                "P1UYD8U019PFUS125"
+              ],
+              "custName": "Yerevan Import Co",
+              "stepIndex": 1,
+              "createdAt": "2026-10-22T17:42:20.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-10-22T20:42:20.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-10-22T20:42:20.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-10-22T20:42:20.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-10-22T17:42:20.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0039",
+              "numericId": 39,
+              "type": "Carfax Request",
+              "status": "Open",
+              "state": "in_progress",
+              "priority": "Normal",
+              "followUpDate": "2026-12-24T09:27",
+              "wakeAt": "2026-12-24T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Customer Desk",
+              "details": "Can you send the Carfax report for this car? FUS125 (HONDA ACCORD)",
+              "fees": [],
+              "vin": "P1UYD8U019PFUS125",
+              "vins": [
+                "P1UYD8U019PFUS125"
+              ],
+              "custName": "Yerevan Import Co",
+              "stepIndex": 1,
+              "createdAt": "2026-12-21T02:00:34.000Z",
+              "createdBy": "Demo Admin",
+              "updatedAt": "2026-12-21T02:00:34.000Z",
+              "updatedBy": "Demo Admin",
+              "assignedTo": "",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-12-21T02:00:34.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Demo Admin",
+                  "at": "2026-12-21T02:00:34.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-14T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN P1UYD8U019PFUS125 added"
+            },
+            {
+              "time": "2026-10-22T17:42:20.000Z",
+              "type": "New Case",
+              "text": "Release/BL Request -> Export Desk [CRM-DEMO0038]"
+            },
+            {
+              "time": "2026-12-21T02:00:34.000Z",
+              "type": "New Case",
+              "text": "Carfax Request -> Customer Desk [CRM-DEMO0039]"
+            }
+          ]
+        }
+      },
+      "interactions": [],
+      "notes": [],
+      "commLog": [],
+      "rating": "",
+      "payments": []
+    },
+    "Batumi Auto Line": {
+      "region": "Georgia",
+      "groups": [
+        "Demo Georgia/ Batumi Auto Line"
+      ],
+      "tags": [],
+      "createdAt": "2026-10-08T09:27:28.000Z",
+      "vehicles": {
+        "KG6FCAJR0WJT4HGEW": {
+          "vin": "KG6FCAJR0WJT4HGEW",
+          "container": "",
+          "createdAt": "2026-10-08T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0040",
+              "numericId": 40,
+              "type": "General Inquiry",
+              "status": "Open",
+              "state": "in_progress",
+              "priority": "High",
+              "followUpDate": "2026-12-21T09:27",
+              "wakeAt": "2026-12-21T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Customer Desk",
+              "details": "What is the current transit time to Poti? T4HGEW (CHEVROLET MALIBU)",
+              "fees": [],
+              "vin": "KG6FCAJR0WJT4HGEW",
+              "vins": [
+                "KG6FCAJR0WJT4HGEW"
+              ],
+              "custName": "Batumi Auto Line",
+              "stepIndex": 1,
+              "createdAt": "2026-12-07T17:57:14.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-12-07T17:57:14.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-12-07T17:57:14.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-12-07T17:57:14.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0041",
+              "numericId": 41,
+              "type": "Title Status",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Title Desk",
+              "details": "Do we have the title yet? Customer is asking every day. T4HGEW (TOYOTA CAMRY)",
+              "fees": [],
+              "vin": "KG6FCAJR0WJT4HGEW",
+              "vins": [
+                "KG6FCAJR0WJT4HGEW"
+              ],
+              "custName": "Batumi Auto Line",
+              "stepIndex": 1,
+              "createdAt": "2026-11-17T23:01:11.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-11-19T05:01:11.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-11-19T05:01:11.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-11-19T05:01:11.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-11-17T23:01:11.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0042",
+              "numericId": 42,
+              "type": "Title Status",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Urgent",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Title Desk",
+              "details": "Do we have the title yet? Customer is asking every day. T4HGEW (CHEVROLET MALIBU)",
+              "fees": [],
+              "vin": "KG6FCAJR0WJT4HGEW",
+              "vins": [
+                "KG6FCAJR0WJT4HGEW"
+              ],
+              "custName": "Batumi Auto Line",
+              "stepIndex": 1,
+              "createdAt": "2026-11-16T05:50:30.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-11-17T01:50:30.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-11-17T01:50:30.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-11-17T01:50:30.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-11-16T05:50:30.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-08T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN KG6FCAJR0WJT4HGEW added"
+            },
+            {
+              "time": "2026-12-07T17:57:14.000Z",
+              "type": "New Case",
+              "text": "General Inquiry -> Customer Desk [CRM-DEMO0040]"
+            },
+            {
+              "time": "2026-11-17T23:01:11.000Z",
+              "type": "New Case",
+              "text": "Title Status -> Title Desk [CRM-DEMO0041]"
+            },
+            {
+              "time": "2026-11-16T05:50:30.000Z",
+              "type": "New Case",
+              "text": "Title Status -> Title Desk [CRM-DEMO0042]"
+            }
+          ]
+        },
+        "R8CY302N6V9EP8NWN": {
+          "vin": "R8CY302N6V9EP8NWN",
+          "container": "",
+          "createdAt": "2026-10-08T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0043",
+              "numericId": 43,
+              "type": "Carfax Request",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Customer Desk",
+              "details": "Can you send the Carfax report for this car? EP8NWN (HYUNDAI SONATA)",
+              "fees": [],
+              "vin": "R8CY302N6V9EP8NWN",
+              "vins": [
+                "R8CY302N6V9EP8NWN"
+              ],
+              "custName": "Batumi Auto Line",
+              "stepIndex": 1,
+              "createdAt": "2026-12-05T13:08:03.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-12-07T15:08:03.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-12-07T15:08:03.000Z",
+              "closedBy": "Agent Two",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-12-07T15:08:03.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-12-05T13:08:03.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-08T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN R8CY302N6V9EP8NWN added"
+            },
+            {
+              "time": "2026-12-05T13:08:03.000Z",
+              "type": "New Case",
+              "text": "Carfax Request -> Customer Desk [CRM-DEMO0043]"
+            }
+          ]
+        }
+      },
+      "interactions": [],
+      "notes": [],
+      "commLog": [],
+      "rating": "",
+      "payments": []
+    },
+    "Sumgait Car Center": {
+      "region": "Azerbaijan",
+      "groups": [
+        "Demo Azerbaijan/ Sumgait Car Center"
+      ],
+      "tags": [],
+      "createdAt": "2026-09-21T09:27:28.000Z",
+      "vehicles": {
+        "DK2DPBK38DM25XHFL": {
+          "vin": "DK2DPBK38DM25XHFL",
+          "container": "",
+          "createdAt": "2026-09-21T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0044",
+              "numericId": 44,
+              "type": "Title Status",
+              "status": "Open",
+              "state": "in_progress",
+              "priority": "High",
+              "followUpDate": "2026-12-23T09:27",
+              "wakeAt": "2026-12-23T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Title Desk",
+              "details": "Do we have the title yet? Customer is asking every day. 25XHFL (LEXUS RX 350)",
+              "fees": [],
+              "vin": "DK2DPBK38DM25XHFL",
+              "vins": [
+                "DK2DPBK38DM25XHFL"
+              ],
+              "custName": "Sumgait Car Center",
+              "stepIndex": 1,
+              "createdAt": "2026-12-08T00:16:21.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-12-08T00:16:21.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-12-08T00:16:21.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-12-08T00:16:21.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0045",
+              "numericId": 45,
+              "type": "Pickup Request",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Dispatch Desk",
+              "details": "Car is paid, please arrange pickup from the auction yard. 25XHFL (NISSAN ALTIMA)",
+              "fees": [],
+              "vin": "DK2DPBK38DM25XHFL",
+              "vins": [
+                "DK2DPBK38DM25XHFL"
+              ],
+              "custName": "Sumgait Car Center",
+              "stepIndex": 1,
+              "createdAt": "2026-12-13T13:39:45.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-12-14T19:39:45.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-12-14T19:39:45.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-12-14T19:39:45.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-12-13T13:39:45.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-09-21T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN DK2DPBK38DM25XHFL added"
+            },
+            {
+              "time": "2026-12-08T00:16:21.000Z",
+              "type": "New Case",
+              "text": "Title Status -> Title Desk [CRM-DEMO0044]"
+            },
+            {
+              "time": "2026-12-13T13:39:45.000Z",
+              "type": "New Case",
+              "text": "Pickup Request -> Dispatch Desk [CRM-DEMO0045]"
+            }
+          ]
+        },
+        "ZW4FD7N05NX07B3S2": {
+          "vin": "ZW4FD7N05NX07B3S2",
+          "container": "",
+          "createdAt": "2026-09-21T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0046",
+              "numericId": 46,
+              "type": "Damage Claim",
+              "status": "Open",
+              "state": "waiting_internal",
+              "priority": "High",
+              "followUpDate": "2026-12-18T09:27",
+              "wakeAt": "2026-12-18T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Damage Desk",
+              "details": "Car arrived with a broken headlight, photos attached in group. 07B3S2 (CHEVROLET MALIBU)",
+              "fees": [],
+              "vin": "ZW4FD7N05NX07B3S2",
+              "vins": [
+                "ZW4FD7N05NX07B3S2"
+              ],
+              "custName": "Sumgait Car Center",
+              "stepIndex": 1,
+              "createdAt": "2026-12-18T17:53:40.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-12-18T17:53:40.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-12-18T17:53:40.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-12-18T17:53:40.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-09-21T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN ZW4FD7N05NX07B3S2 added"
+            },
+            {
+              "time": "2026-12-18T17:53:40.000Z",
+              "type": "New Case",
+              "text": "Damage Claim -> Damage Desk [CRM-DEMO0046]"
+            }
+          ]
+        },
+        "UYCTXUWA8BRG761T4": {
+          "vin": "UYCTXUWA8BRG761T4",
+          "container": "",
+          "createdAt": "2026-09-21T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0047",
+              "numericId": 47,
+              "type": "Pickup Request",
+              "status": "Open",
+              "state": "waiting_internal",
+              "priority": "Normal",
+              "followUpDate": "2026-12-19T09:27",
+              "wakeAt": "2026-12-19T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Dispatch Desk",
+              "details": "Car is paid, please arrange pickup from the auction yard. G761T4 (CHEVROLET MALIBU)",
+              "fees": [],
+              "vin": "UYCTXUWA8BRG761T4",
+              "vins": [
+                "UYCTXUWA8BRG761T4"
+              ],
+              "custName": "Sumgait Car Center",
+              "stepIndex": 1,
+              "createdAt": "2026-10-17T08:48:29.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-10-17T08:48:29.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-10-17T08:48:29.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-10-17T08:48:29.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0048",
+              "numericId": 48,
+              "type": "Receiver Name Change",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Urgent",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Export Desk",
+              "details": "Change the receiver name to our new company please. G761T4 (FORD ESCAPE)",
+              "fees": [],
+              "vin": "UYCTXUWA8BRG761T4",
+              "vins": [
+                "UYCTXUWA8BRG761T4"
+              ],
+              "custName": "Sumgait Car Center",
+              "stepIndex": 1,
+              "createdAt": "2026-11-18T20:03:15.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-11-20T22:03:15.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-11-20T22:03:15.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-11-20T22:03:15.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-11-18T20:03:15.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-09-21T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN UYCTXUWA8BRG761T4 added"
+            },
+            {
+              "time": "2026-10-17T08:48:29.000Z",
+              "type": "New Case",
+              "text": "Pickup Request -> Dispatch Desk [CRM-DEMO0047]"
+            },
+            {
+              "time": "2026-11-18T20:03:15.000Z",
+              "type": "New Case",
+              "text": "Receiver Name Change -> Export Desk [CRM-DEMO0048]"
+            }
+          ]
+        }
+      },
+      "interactions": [],
+      "notes": [],
+      "commLog": [],
+      "rating": "",
+      "payments": []
+    },
+    "Tashkent Auto Link": {
+      "region": "Uzbekistan",
+      "groups": [
+        "Demo Uzbekistan/ Tashkent Auto Link"
+      ],
+      "tags": [],
+      "createdAt": "2026-10-07T09:27:28.000Z",
+      "vehicles": {
+        "EC7XL4GE9FPG385MR": {
+          "vin": "EC7XL4GE9FPG385MR",
+          "container": "",
+          "createdAt": "2026-10-07T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0049",
+              "numericId": 49,
+              "type": "Damage Claim",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "High",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Damage Desk",
+              "details": "Car arrived with a broken headlight, photos attached in group. G385MR (KIA OPTIMA)",
+              "fees": [],
+              "vin": "EC7XL4GE9FPG385MR",
+              "vins": [
+                "EC7XL4GE9FPG385MR"
+              ],
+              "custName": "Tashkent Auto Link",
+              "stepIndex": 1,
+              "createdAt": "2026-11-18T19:10:15.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-11-20T21:10:15.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-11-20T21:10:15.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-11-20T21:10:15.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-11-18T19:10:15.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-07T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN EC7XL4GE9FPG385MR added"
+            },
+            {
+              "time": "2026-11-18T19:10:15.000Z",
+              "type": "New Case",
+              "text": "Damage Claim -> Damage Desk [CRM-DEMO0049]"
+            }
+          ]
+        },
+        "UU0TTN5S7SSKVNXE2": {
+          "vin": "UU0TTN5S7SSKVNXE2",
+          "container": "",
+          "createdAt": "2026-10-07T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0050",
+              "numericId": 50,
+              "type": "Title Status",
+              "status": "Open",
+              "state": "new",
+              "priority": "Normal",
+              "followUpDate": "2026-12-17T09:27",
+              "wakeAt": "2026-12-17T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Title Desk",
+              "details": "Do we have the title yet? Customer is asking every day. KVNXE2 (LEXUS RX 350)",
+              "fees": [],
+              "vin": "UU0TTN5S7SSKVNXE2",
+              "vins": [
+                "UU0TTN5S7SSKVNXE2"
+              ],
+              "custName": "Tashkent Auto Link",
+              "stepIndex": 1,
+              "createdAt": "2026-11-15T17:23:58.000Z",
+              "createdBy": "Agent Two",
+              "updatedAt": "2026-11-15T17:23:58.000Z",
+              "updatedBy": "Agent Two",
+              "assignedTo": "Agent Two",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-11-15T17:23:58.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent Two",
+                  "at": "2026-11-15T17:23:58.000Z"
+                }
+              ]
+            },
+            {
+              "id": "CRM-DEMO0051",
+              "numericId": 51,
+              "type": "Title Status",
+              "status": "Closed",
+              "state": "closed",
+              "priority": "Normal",
+              "followUpDate": null,
+              "wakeAt": null,
+              "wakeReason": "closed",
+              "targetGroup": "Title Desk",
+              "details": "Do we have the title yet? Customer is asking every day. KVNXE2 (TOYOTA CAMRY)",
+              "fees": [],
+              "vin": "UU0TTN5S7SSKVNXE2",
+              "vins": [
+                "UU0TTN5S7SSKVNXE2"
+              ],
+              "custName": "Tashkent Auto Link",
+              "stepIndex": 1,
+              "createdAt": "2026-10-23T07:04:18.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-10-24T03:04:18.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": "2026-10-24T03:04:18.000Z",
+              "closedBy": "Agent One",
+              "closeReason": "Resolved",
+              "stateChangedAt": "2026-10-24T03:04:18.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-10-23T07:04:18.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-07T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN UU0TTN5S7SSKVNXE2 added"
+            },
+            {
+              "time": "2026-11-15T17:23:58.000Z",
+              "type": "New Case",
+              "text": "Title Status -> Title Desk [CRM-DEMO0050]"
+            },
+            {
+              "time": "2026-10-23T07:04:18.000Z",
+              "type": "New Case",
+              "text": "Title Status -> Title Desk [CRM-DEMO0051]"
+            }
+          ]
+        },
+        "NNE09M5TXGZPC0YKC": {
+          "vin": "NNE09M5TXGZPC0YKC",
+          "container": "",
+          "createdAt": "2026-10-07T09:27:28.000Z",
+          "cases": [
+            {
+              "id": "CRM-DEMO0052",
+              "numericId": 52,
+              "type": "Release/BL Request",
+              "status": "Open",
+              "state": "in_progress",
+              "priority": "High",
+              "followUpDate": "2026-12-22T09:27",
+              "wakeAt": "2026-12-22T09:27:28.000Z",
+              "wakeReason": "follow-up",
+              "targetGroup": "Export Desk",
+              "details": "Please send the bill of lading so we can release the car. PC0YKC (FORD ESCAPE)",
+              "fees": [],
+              "vin": "NNE09M5TXGZPC0YKC",
+              "vins": [
+                "NNE09M5TXGZPC0YKC"
+              ],
+              "custName": "Tashkent Auto Link",
+              "stepIndex": 1,
+              "createdAt": "2026-12-18T08:12:42.000Z",
+              "createdBy": "Agent One",
+              "updatedAt": "2026-12-18T08:12:42.000Z",
+              "updatedBy": "Agent One",
+              "assignedTo": "Agent One",
+              "reassignments": 0,
+              "tags": [],
+              "closedAt": null,
+              "closedBy": null,
+              "closeReason": "",
+              "stateChangedAt": "2026-12-18T08:12:42.000Z",
+              "resolvedAt": null,
+              "slaPausedMs": 0,
+              "pausedAt": null,
+              "pauseLog": [],
+              "thread": [],
+              "firstInboundAt": null,
+              "firstResponseAt": null,
+              "history": [
+                {
+                  "action": "Created",
+                  "detail": "Demo case",
+                  "by": "Agent One",
+                  "at": "2026-12-18T08:12:42.000Z"
+                }
+              ]
+            }
+          ],
+          "timeline": [
+            {
+              "time": "2026-10-07T09:27:28.000Z",
+              "type": "Added",
+              "text": "VIN NNE09M5TXGZPC0YKC added"
+            },
+            {
+              "time": "2026-12-18T08:12:42.000Z",
+              "type": "New Case",
+              "text": "Release/BL Request -> Export Desk [CRM-DEMO0052]"
+            }
+          ]
+        }
+      },
+      "interactions": [],
+      "notes": [],
+      "commLog": [],
+      "rating": "",
+      "payments": []
+    }
+  },
+  "templates": [],
+  "queries": [],
+  "rates": {},
+  "settings": {
+    "customCaseTypes": [],
+    "customRoutes": [],
+    "followupCadence": {
+      "default": 3,
+      "Load Plan": 1,
+      "Pickup Request": 1
+    },
+    "storage": {
+      "freeBusinessDays": 3,
+      "dailyRate": 0.0,
+      "holidays": []
+    }
+  },
+  "complaints": [],
+  "subtasks": {},
+  "team_members": [
+    "Agent One",
+    "Agent Two"
+  ],
+  "email_templates": [],
+  "recurring_tasks": [],
+  "tasks": [],
+  "meetings": [],
+  "error_log": [],
+  "compliance_log": [],
+  "satisfaction": [],
+  "audit_log": [
+    {
+      "time": "2026-12-21T13:57:41.076192",
+      "action": "Job",
+      "detail": "Created JOB-20261221-9E801F: Call Silk Road about payment",
+      "by": "Demo Admin",
+      "prevHash": "0e43090e26d0732c9a9875894695b28d6e230e2f3b7834575f7cda5309ed4e50",
+      "hash": "ad273dd44df16438cff646334990d3ad507fcbba1e383d8a3533ef98ab083ec8"
+    },
+    {
+      "time": "2026-12-21T13:57:41.064466",
+      "action": "Auth",
+      "detail": "Demo Admin logged in",
+      "by": "Demo Admin",
+      "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "0e43090e26d0732c9a9875894695b28d6e230e2f3b7834575f7cda5309ed4e50"
+    }
+  ],
+  "parse_history": [],
+  "bayesian": {},
+  "sla_settings": {
+    "Payment/Finance": 24,
+    "Load Plan": 48,
+    "Pickup Request": 24,
+    "Title Status": 72,
+    "Release/BL Request": 24,
+    "Receiver Name Change": 48,
+    "Damage Claim": 24,
+    "Carfax Request": 24,
+    "Value Added Service": 12,
+    "General Inquiry": 48,
+    "businessHours": {
+      "start": 13,
+      "end": 21,
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "holidays": []
+    }
+  },
+  "streak": {},
+  "damage_claims": [],
+  "pending_replies": [],
+  "deals": [
+    {
+      "id": "DEAL-D01",
+      "reference": "Silk Road Motors - rates",
+      "customer": "Silk Road Motors",
+      "customerKeys": [
+        "Silk Road Motors"
+      ],
+      "appliesTo": [
+        "Silk Road Motors"
+      ],
+      "region": "Georgia",
+      "effectiveDate": null,
+      "status": "Confirmed",
+      "currency": "USD",
+      "items": [
+        {
+          "label": "Towing discount",
+          "amount": -50,
+          "note": "per vehicle"
+        },
+        {
+          "label": "Free storage days",
+          "amount": 5,
+          "note": "days"
+        }
+      ],
+      "notes": "Demo agreement",
+      "confirmedBy": "Demo Admin",
+      "source": "demo",
+      "vin": "",
+      "createdAt": "2026-12-21T09:27:28.000Z",
+      "updatedAt": "2026-12-21T09:27:28.000Z"
+    },
+    {
+      "id": "DEAL-D02",
+      "reference": "Caucasus Auto Import - rates",
+      "customer": "Caucasus Auto Import",
+      "customerKeys": [
+        "Caucasus Auto Import"
+      ],
+      "appliesTo": [
+        "Caucasus Auto Import"
+      ],
+      "region": "Georgia",
+      "effectiveDate": null,
+      "status": "Confirmed",
+      "currency": "USD",
+      "items": [
+        {
+          "label": "Towing discount",
+          "amount": -50,
+          "note": "per vehicle"
+        },
+        {
+          "label": "Free storage days",
+          "amount": 5,
+          "note": "days"
+        }
+      ],
+      "notes": "Demo agreement",
+      "confirmedBy": "Demo Admin",
+      "source": "demo",
+      "vin": "",
+      "createdAt": "2026-12-21T09:27:28.000Z",
+      "updatedAt": "2026-12-21T09:27:28.000Z"
+    },
+    {
+      "id": "DEAL-D03",
+      "reference": "Baku Car Hub - rates",
+      "customer": "Baku Car Hub",
+      "customerKeys": [
+        "Baku Car Hub"
+      ],
+      "appliesTo": [
+        "Baku Car Hub"
+      ],
+      "region": "Azerbaijan",
+      "effectiveDate": null,
+      "status": "Confirmed",
+      "currency": "USD",
+      "items": [
+        {
+          "label": "Towing discount",
+          "amount": -50,
+          "note": "per vehicle"
+        },
+        {
+          "label": "Free storage days",
+          "amount": 5,
+          "note": "days"
+        }
+      ],
+      "notes": "Demo agreement",
+      "confirmedBy": "Demo Admin",
+      "source": "demo",
+      "vin": "",
+      "createdAt": "2026-12-21T09:27:28.000Z",
+      "updatedAt": "2026-12-21T09:27:28.000Z"
+    }
+  ],
+  "policies": [],
+  "containers": [],
+  "whatsapp_groups": {
+    "customerGroups": {
+      "Silk Road Motors": [
+        "Demo Georgia/ Silk Road Motors"
+      ],
+      "Caucasus Auto Import": [
+        "Demo Georgia/ Caucasus Auto Import"
+      ],
+      "Baku Car Hub": [
+        "Demo Azerbaijan/ Baku Car Hub"
+      ],
+      "Ararat Vehicles LLC": [
+        "Demo Armenia/ Ararat Vehicles LLC"
+      ],
+      "Tbilisi Auto Group": [
+        "Demo Georgia/ Tbilisi Auto Group"
+      ],
+      "Ganja Motors": [
+        "Demo Azerbaijan/ Ganja Motors"
+      ],
+      "Almaty Car Trade": [
+        "Demo Kazakhstan/ Almaty Car Trade"
+      ],
+      "Kutaisi Dealers": [
+        "Demo Georgia/ Kutaisi Dealers"
+      ],
+      "Yerevan Import Co": [
+        "Demo Armenia/ Yerevan Import Co"
+      ],
+      "Batumi Auto Line": [
+        "Demo Georgia/ Batumi Auto Line"
+      ],
+      "Sumgait Car Center": [
+        "Demo Azerbaijan/ Sumgait Car Center"
+      ],
+      "Tashkent Auto Link": [
+        "Demo Uzbekistan/ Tashkent Auto Link"
+      ]
+    },
+    "internalGroups": [
+      "Customer Desk",
+      "Damage Desk",
+      "Dispatch Desk",
+      "Export Desk",
+      "Finance Desk",
+      "Title Desk"
+    ]
+  },
+  "users": {
+    "Demo Admin": {
+      "salt": "550c566660030818bff9e8338ba15a24",
+      "pin_hash": "c73e09a1eb66bbb69245a3b935a8be16465143f5314c048d7804258a6ab0073c",
+      "kdf": "pbkdf2_sha256",
+      "iterations": 20000,
+      "role": "admin"
+    },
+    "Agent One": {
+      "salt": "ed8b3c8694e7d83fe2334fa36a2f6dc5",
+      "pin_hash": "9f9cdc14229e36b955101ceb08f1044b80af73da245bc642835610c8cc33c5ea",
+      "kdf": "pbkdf2_sha256",
+      "iterations": 20000,
+      "role": "agent"
+    },
+    "Agent Two": {
+      "salt": "58c6bbe33b2af47d673079b20049e7f6",
+      "pin_hash": "6af20641a70ed9084c2619537dd44a203f7f8da1edf500158e8225e091f1a276",
+      "kdf": "pbkdf2_sha256",
+      "iterations": 20000,
+      "role": "agent"
+    }
+  },
+  "jobs": [
+    {
+      "id": "JOB-20261221-9E801F",
+      "title": "Call Silk Road about payment",
+      "body": "",
+      "tags": [],
+      "status": "open",
+      "priority": "normal",
+      "due": "2026-12-22",
+      "assignee": "",
+      "pinned": false,
+      "archived": false,
+      "links": {},
+      "createdAt": "2026-12-21T09:27:41Z",
+      "createdBy": "Demo Admin",
+      "updatedAt": "2026-12-21T09:27:41Z",
+      "updatedBy": "Demo Admin",
+      "rev": 1,
+      "history": [
+        {
+          "time": "2026-12-21T09:27:41Z",
+          "by": "Demo Admin",
+          "action": "created",
+          "changes": []
+        }
+      ]
+    }
+  ],
+  "policy_rules": [],
+  "_manifest": {
+    "version": 2,
+    "created_at": "2026-12-21T13:57:41",
+    "host": "unknown",
+    "keys": {
+      "customers": {
+        "type": "dict",
+        "count": 12,
+        "sha256": "9092d5402644638b491d60a33616d320f3eaaa9542b879df5437f74e5d1a63c1"
+      },
+      "templates": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "queries": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "rates": {
+        "type": "dict",
+        "count": 0,
+        "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "settings": {
+        "type": "dict",
+        "count": 4,
+        "sha256": "88e140624919ee027d041bebc788725033d37ea1f664757fd241aa3ce09400de"
+      },
+      "complaints": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "subtasks": {
+        "type": "dict",
+        "count": 0,
+        "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "team_members": {
+        "type": "list",
+        "count": 2,
+        "sha256": "4b4f907483989780820c1d21edd630ed2db4fded838db57b773da70838fd653f"
+      },
+      "email_templates": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "recurring_tasks": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "tasks": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "meetings": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "error_log": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "compliance_log": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "satisfaction": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "audit_log": {
+        "type": "list",
+        "count": 2,
+        "sha256": "18ee3bd1948b5cf96f82c3cb8f867f2fc817b74fe01392acaa582a66f6864129"
+      },
+      "parse_history": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "bayesian": {
+        "type": "dict",
+        "count": 0,
+        "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "sla_settings": {
+        "type": "dict",
+        "count": 11,
+        "sha256": "47fe97f438b4ed3554e4ba864d22255e916a2c471b39b6636aee69c2bd0d7c5e"
+      },
+      "streak": {
+        "type": "dict",
+        "count": 0,
+        "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "damage_claims": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "pending_replies": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "deals": {
+        "type": "list",
+        "count": 3,
+        "sha256": "2dcad94bb77de0d8e71c0b1615c0645d5530bf03b12a40014c5af68bf6ee4b58"
+      },
+      "policies": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "containers": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "whatsapp_groups": {
+        "type": "dict",
+        "count": 2,
+        "sha256": "b5fca516ea5ba5b59017af9d2bbe968596258abd857638ad170ed2b2a6e2f735"
+      },
+      "users": {
+        "type": "dict",
+        "count": 3,
+        "sha256": "1a42c2b49db0ba7401bad4309e53eab0f6c8ba990f20c773e1c1ace5b489b389"
+      },
+      "jobs": {
+        "type": "list",
+        "count": 1,
+        "sha256": "b76119b347bf2d8c4a4cfba2731d571b8bef3a7c75267cc4058c6653a04a36a7"
+      },
+      "policy_rules": {
+        "type": "list",
+        "count": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    }
+  }
+}

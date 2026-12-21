@@ -1,0 +1,23 @@
+{
+ "Demo Admin": {
+  "salt": "550c566660030818bff9e8338ba15a24",
+  "pin_hash": "c73e09a1eb66bbb69245a3b935a8be16465143f5314c048d7804258a6ab0073c",
+  "kdf": "pbkdf2_sha256",
+  "iterations": 20000,
+  "role": "admin"
+ },
+ "Agent One": {
+  "salt": "ed8b3c8694e7d83fe2334fa36a2f6dc5",
+  "pin_hash": "9f9cdc14229e36b955101ceb08f1044b80af73da245bc642835610c8cc33c5ea",
+  "kdf": "pbkdf2_sha256",
+  "iterations": 20000,
+  "role": "agent"
+ },
+ "Agent Two": {
+  "salt": "58c6bbe33b2af47d673079b20049e7f6",
+  "pin_hash": "6af20641a70ed9084c2619537dd44a203f7f8da1edf500158e8225e091f1a276",
+  "kdf": "pbkdf2_sha256",
+  "iterations": 20000,
+  "role": "agent"
+ }
+}
