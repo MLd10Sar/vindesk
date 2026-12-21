@@ -326,7 +326,7 @@ td{padding:10px;border-bottom:1px solid #ecf0f1;font-size:12px}tr:hover{backgrou
                     <label class="fee-check"><input type="checkbox" id="feeBL"><span>BL Amend ($120)</span></label>
                     <label class="fee-check"><input type="checkbox" id="feeWrap"><span>Wrapping ($80)</span></label>
                     <label class="fee-check"><input type="checkbox" id="feeMoisture"><span>Moisture ($40)</span></label>
-                    <label class="fee-check"><input type="checkbox" id="feeTitle"><span>Title ($200)</span></label>
+                    <label class="fee-check"><input type="checkbox" id="feeTitle"><span>Title fee</span></label>
                 </div></div>
                 <div class="form-group"><label>Details</label><textarea id="caseDetails" placeholder="Message details..."></textarea></div>
                 <div class="form-group" id="policyWatchGroup" style="display:none">
@@ -538,7 +538,7 @@ td{padding:10px;border-bottom:1px solid #ecf0f1;font-size:12px}tr:hover{backgrou
                 </div>
                 <div class="card" style="padding:10px 12px;margin-bottom:10px;background:#f8f9fa">
                     <label style="display:flex;align-items:center;gap:8px;margin:0;font-size:12px;font-weight:600;cursor:pointer"><input type="checkbox" id="titleConfRemarkOn" onchange="toggleTitleRemark()" style="width:auto;margin:0"> Add a customer remark to this confirmation (optional)</label>
-                    <div id="titleConfRemarkWrap" style="display:none;margin-top:8px"><textarea id="titleConfRemark" style="min-height:55px" placeholder="Only printed when the box above is ticked, e.g. customer approved the urgent $450 title fee."></textarea></div>
+                    <div id="titleConfRemarkWrap" style="display:none;margin-top:8px"><textarea id="titleConfRemark" style="min-height:55px" placeholder="Only printed when the box above is ticked, e.g. customer approved the urgent title fee."></textarea></div>
                 </div>
                 <div id="titleConfPreview" style="font-size:12px;background:#f8f9fa;border:1px solid var(--border);border-radius:8px;padding:10px;margin-bottom:10px;white-space:pre-wrap"></div>
                 <div style="display:flex;gap:8px;flex-wrap:wrap">
@@ -566,7 +566,7 @@ td{padding:10px;border-bottom:1px solid #ecf0f1;font-size:12px}tr:hover{backgrou
                 <div class="form-group"><label>Reference - exact email subject (blank = generate one)</label><input type="text" id="dealEditReference" placeholder="Confirmation of Agreed Deal Terms -|- ..."></div>
                 <div class="form-row">
                     <div class="form-group"><label>Applies to</label><select id="dealEditScope" onchange="syncDealScopeFields()"><option value="customer">One customer</option><option value="region">A whole region</option><option value="all">All customers (rate card)</option></select></div>
-                    <div class="form-group"><label>Customer</label><input type="text" id="dealEditCustomer" placeholder="Silk Road Motors"></div>
+                    <div class="form-group"><label>Customer</label><input type="text" id="dealEditCustomer" placeholder="Zelvaro Motors"></div>
                     <div class="form-group"><label>Region</label><input type="text" id="dealEditRegion" placeholder="Georgia / Azerbaijan / Armenia"></div>
                     <div class="form-group"><label>Effective date</label><input type="date" id="dealEditEffective"></div>
                 </div>
@@ -619,7 +619,7 @@ td{padding:10px;border-bottom:1px solid #ecf0f1;font-size:12px}tr:hover{backgrou
                         <div class="form-group"><label>Priority</label><select id="policyRulePriority"><option value="info">Info</option><option value="warn">Warning</option><option value="critical">Critical</option></select></div>
                     </div>
                     <div class="form-row">
-                        <div class="form-group"><label>Customers (comma separated, blank = any)</label><input type="text" id="policyRuleCustomers" placeholder="Silk Road Motors"></div>
+                        <div class="form-group"><label>Customers (comma separated, blank = any)</label><input type="text" id="policyRuleCustomers" placeholder="Zelvaro Motors"></div>
                         <div class="form-group"><label>Case types (comma separated, blank = any)</label><input type="text" id="policyRuleCaseTypes" placeholder="Title Status"></div>
                     </div>
                     <div class="form-row">
@@ -638,7 +638,7 @@ td{padding:10px;border-bottom:1px solid #ecf0f1;font-size:12px}tr:hover{backgrou
                     </div>
                     <div class="form-group"><label>What to tell the customer</label><textarea id="policyRuleNote" rows="2" placeholder="Charge $50 for a WA bill of sale when the loading point is CA."></textarea></div>
                     <div class="form-row">
-                        <div class="form-group"><label>Source / reference</label><input type="text" id="policyRuleSource" placeholder="Silk Road Motors agreement"></div>
+                        <div class="form-group"><label>Source / reference</label><input type="text" id="policyRuleSource" placeholder="Zelvaro Motors agreement"></div>
                         <div class="form-group" style="display:flex;align-items:flex-end;gap:8px"><label style="display:flex;align-items:center;gap:6px;font-weight:600"><input type="checkbox" id="policyRuleActive" checked> Active</label></div>
                     </div>
                     <div style="display:flex;gap:8px;margin-top:8px">
@@ -658,7 +658,7 @@ td{padding:10px;border-bottom:1px solid #ecf0f1;font-size:12px}tr:hover{backgrou
             </div>
             <div class="card" id="backupCard" style="margin-top:15px"><h3>Data Backups (Auto-Safety)</h3><p style="font-size:11px;color:var(--gray);margin-bottom:8px">Every save is written atomically (temp file + rename) and keeps the previous version automatically. Restore any file here if something goes wrong.</p><div style="display:flex;gap:8px;margin-bottom:10px"><button class="btn btn-primary" onclick="backupNow()">Backup Now</button><button class="btn btn-small btn-secondary" onclick="loadBackupList()">Refresh List</button></div><div id="backupPanel" style="font-size:12px;max-height:340px;overflow-y:auto"></div></div>
             <div class="card" style="margin-top:15px"><h3>SLA Hours</h3><div id="slaSettings" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px"></div><button class="btn btn-primary" id="slaSaveBtn" onclick="saveSLASettings()" style="margin-top:12px">Save</button></div>
-            <div class="card" style="margin-top:15px"><h3>Storage Policy</h3><p style="font-size:11px;color:var(--gray);margin-bottom:8px">The payment date is free day 1. Storage through the 3rd business day is billed to the customer; storage after that is the company’s responsibility. Weekends and listed holidays are skipped.</p><div class="form-row"><div class="form-group"><label>Free business days</label><input type="number" id="storageFreeDays" min="0" max="30" value="3"></div><div class="form-group"><label>Default rate / day ($)</label><input type="number" id="storageDailyRate" min="0" step="0.01" value="0"></div><div class="form-group"><label>Holidays (YYYY-MM-DD, comma separated)</label><input type="text" id="storageHolidays" placeholder="2026-12-24, 2026-12-25"></div></div><div style="display:flex;gap:8px;align-items:center"><button class="btn btn-small btn-primary" id="storageSaveBtn" onclick="saveStoragePolicy()">Save policy</button><button class="btn btn-small btn-secondary" onclick="loadStoragePolicy()">Reload</button><span id="storagePolicyNote" style="font-size:11px;color:var(--gray)"></span></div></div>
+            <div class="card" style="margin-top:15px"><h3>Storage Policy</h3><p style="font-size:11px;color:var(--gray);margin-bottom:8px">The payment date is free day 1. Storage through the 3rd business day is billed to the customer; after that, your company policy decides who pays. Weekends and listed holidays are skipped.</p><div class="form-row"><div class="form-group"><label>Free business days</label><input type="number" id="storageFreeDays" min="0" max="30" value="3"></div><div class="form-group"><label>Default rate / day ($)</label><input type="number" id="storageDailyRate" min="0" step="0.01" value="0"></div><div class="form-group"><label>Holidays (YYYY-MM-DD, comma separated)</label><input type="text" id="storageHolidays" placeholder="2026-12-24, 2026-12-25"></div></div><div style="display:flex;gap:8px;align-items:center"><button class="btn btn-small btn-primary" id="storageSaveBtn" onclick="saveStoragePolicy()">Save policy</button><button class="btn btn-small btn-secondary" onclick="loadStoragePolicy()">Reload</button><span id="storagePolicyNote" style="font-size:11px;color:var(--gray)"></span></div></div>
             <div class="card" style="margin-top:15px"><h3>Follow-Up Cadence</h3><p style="font-size:11px;color:var(--gray);margin-bottom:8px">Days until a case automatically gets its next follow-up. When you click <b>Next &rarr;</b> on a case, the next step is scheduled using this cadence.</p><div id="cadenceSettings" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px 12px"></div><button class="btn btn-primary" onclick="saveCadenceSettings()" style="margin-top:12px">Save Cadence</button></div>
             <div class="card" style="margin-top:15px"><h3>Case Types & Routes</h3><p style="font-size:11px;color:var(--gray);margin-bottom:8px">Add custom case types or route groups. These sync to the server so everyone sees them.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-primary" onclick="addCustomCaseType()">New Case Type</button><button class="btn btn-primary" onclick="addCustomRoute()">New Route Group</button></div><div id="customMetaList" style="margin-top:12px"></div></div>
             <div class="card" style="margin-top:15px"><h3>Security & Users</h3><div id="userMgmtPanel"></div></div>

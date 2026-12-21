@@ -1,5 +1,5 @@
-const customerAliases={"silkroad": "Silk Road Motors", "caucasus": "Caucasus Auto Import", "bakucarh": "Baku Car Hub", "araratve": "Ararat Vehicles LLC", "tbilisia": "Tbilisi Auto Group", "ganjamot": "Ganja Motors", "almatyca": "Almaty Car Trade", "kutaisid": "Kutaisi Dealers", "yerevani": "Yerevan Import Co", "batumiau": "Batumi Auto Line", "sumgaitc": "Sumgait Car Center", "tashkent": "Tashkent Auto Link"};
-const knownCustomers=["Silk Road Motors", "Caucasus Auto Import", "Baku Car Hub", "Ararat Vehicles LLC", "Tbilisi Auto Group", "Ganja Motors", "Almaty Car Trade", "Kutaisi Dealers", "Yerevan Import Co", "Batumi Auto Line", "Sumgait Car Center", "Tashkent Auto Link"];
+const customerAliases={"zelvarom": "Zelvaro Motors", "kintraau": "Kintra Auto Import", "orvaneca": "Orvane Car Hub", "talmeriv": "Talmeri Vehicles LLC", "quessaau": "Quessa Auto Group", "brivonmo": "Brivon Motors", "ystrelca": "Ystrel Car Trade", "duvantad": "Duvanta Dealers", "pellucor": "Pellucor Import Co", "marovica": "Marovic Auto Line", "fennickc": "Fennick Car Center", "ulvaroau": "Ulvaro Auto Link"};
+const knownCustomers=["Zelvaro Motors", "Kintra Auto Import", "Orvane Car Hub", "Talmeri Vehicles LLC", "Quessa Auto Group", "Brivon Motors", "Ystrel Car Trade", "Duvanta Dealers", "Pellucor Import Co", "Marovic Auto Line", "Fennick Car Center", "Ulvaro Auto Link"];
 /* ==========================================================================
    PATTERN ENGINE (browser mirror of server/pattern_engine.py)
    Single source of truth for "what is this thing": VIN shape + ISO 3779
@@ -20,10 +20,10 @@ PE.foldName=function(t){return String(t||'').normalize?String(t||'').normalize('
 PE.tokens=function(t){return String(t||'').normalize?String(t||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean):String(t||'').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean)};
 PE.canonicalCustomer=function(name,existing){existing=existing||Object.keys(customers||{});const raw=String(name||'').trim();if(!raw)return raw;const f=PE.foldName(raw);let hit=null;existing.forEach(function(n){if(!hit&&PE.foldName(n)===f)hit=n});if(hit)return hit;const toks=PE.tokens(raw);let aliasHit=null;const aliases=Object.keys(customerAliases).sort(function(a,b){return b.length-a.length});for(const alias of aliases){const aT=PE.tokens(alias);if(!aT.length)continue;let found=false;for(let i=0;i+aT.length<=toks.length;i++){let ok=true;for(let j=0;j<aT.length;j++){if(toks[i+j]!==aT[j]){ok=false;break}}if(ok){found=true;break}}if(found){aliasHit=customerAliases[alias];break}}if(aliasHit){let target=null;existing.forEach(function(n){if(!target&&PE.foldName(n)===PE.foldName(aliasHit))target=n});return target||aliasHit}return raw};
 
-const customerGroups={"Silk Road Motors": ["Demo Georgia/ Silk Road Motors"], "Caucasus Auto Import": ["Demo Georgia/ Caucasus Auto Import"], "Baku Car Hub": ["Demo Azerbaijan/ Baku Car Hub"], "Ararat Vehicles LLC": ["Demo Armenia/ Ararat Vehicles LLC"], "Tbilisi Auto Group": ["Demo Georgia/ Tbilisi Auto Group"], "Ganja Motors": ["Demo Azerbaijan/ Ganja Motors"], "Almaty Car Trade": ["Demo Kazakhstan/ Almaty Car Trade"], "Kutaisi Dealers": ["Demo Georgia/ Kutaisi Dealers"], "Yerevan Import Co": ["Demo Armenia/ Yerevan Import Co"], "Batumi Auto Line": ["Demo Georgia/ Batumi Auto Line"], "Sumgait Car Center": ["Demo Azerbaijan/ Sumgait Car Center"], "Tashkent Auto Link": ["Demo Uzbekistan/ Tashkent Auto Link"]};
+const customerGroups={"Zelvaro Motors": ["Demo Georgia/ Zelvaro Motors"], "Kintra Auto Import": ["Demo Georgia/ Kintra Auto Import"], "Orvane Car Hub": ["Demo Azerbaijan/ Orvane Car Hub"], "Talmeri Vehicles LLC": ["Demo Armenia/ Talmeri Vehicles LLC"], "Quessa Auto Group": ["Demo Georgia/ Quessa Auto Group"], "Brivon Motors": ["Demo Azerbaijan/ Brivon Motors"], "Ystrel Car Trade": ["Demo Kazakhstan/ Ystrel Car Trade"], "Duvanta Dealers": ["Demo Georgia/ Duvanta Dealers"], "Pellucor Import Co": ["Demo Armenia/ Pellucor Import Co"], "Marovic Auto Line": ["Demo Georgia/ Marovic Auto Line"], "Fennick Car Center": ["Demo Azerbaijan/ Fennick Car Center"], "Ulvaro Auto Link": ["Demo Uzbekistan/ Ulvaro Auto Link"]};
 const internalGroups={"Operations Team": {"cat": "general", "desc": "Core operations team"}, "Bidding Desk": {"cat": "bidding", "desc": "Auction bids, buy-now and bidding problems"}, "Load Planning": {"cat": "export", "desc": "Load plans and container bookings"}, "Export Desk": {"cat": "export", "desc": "Export documents and receiver name changes"}, "Damage Desk": {"cat": "damage", "desc": "Damage claims with photos for review"}, "Cash Vouchers": {"cat": "finance", "desc": "Payment confirmations and cash vouchers"}, "Finance Desk": {"cat": "finance", "desc": "Invoices, balances and refunds"}, "Release Desk": {"cat": "release", "desc": "Release confirmations and bills of lading"}, "Data Entry Desk": {"cat": "data", "desc": "Data entry, wrapping and extra services"}, "Title Desk": {"cat": "title", "desc": "Titles and title status"}, "Dispatch Desk": {"cat": "dispatch", "desc": "Pickup and towing from auction yards"}, "Urgent Dispatch": {"cat": "dispatch", "desc": "Urgent pickups"}, "Rates Desk": {"cat": "rates", "desc": "Rate decisions and special prices"}, "CRM Management": {"cat": "management", "desc": "Escalations and management decisions"}, "Storage Desk": {"cat": "storage", "desc": "Storage charges and disputes"}, "Clearance Desk": {"cat": "clearance", "desc": "Customs clearance at destination"}};
 const contactPersons={};
-const rates={"Wrapping": 80, "Moisture absorbers": 40, "Container slot - East coast": 150, "Container slot - West coast": 160, "Container slot - Gulf": 170, "Bill of lading amendment": 120, "Receiver name change": 150, "Title replacement": 200, "Hybrid/EV handling": 50, "Extra keys": 25};
+const rates={"Wrapping": 80, "Moisture absorbers": 40, "Container slot - East coast": 150, "Container slot - West coast": 160, "Container slot - Gulf": 170, "Bill of lading amendment": 120, "Receiver name change": 150, "Hybrid/EV handling": 50, "Extra keys": 25};
 const tagOptions=['VIP','Problem','New','At-Risk','Favorite'];
 const caseTagOptions=['VIP','Urgent','Follow-up','Blocked','Waiting Customer','Load','Finance','Pickup','Receiver Name','Damage','Account','Bidding','Title','Balance','Invoice','Release','BL','Green','Opening Container','Bank','Poti','Payment Applied Request','Rate'];
 function cleanTagList(value,limit,maxLen){
@@ -1859,7 +1859,7 @@ const rawNums=text.match(/\b\d{7,10}\b/g)||[];
 const _dedupVins=[...new Set(vins)];
 document.getElementById('vins').value=_dedupVins.join(', ');let dc='Unknown',cf=0;const lo=text.toLowerCase();for(const[k,v] of Object.entries(customerAliases)){if(lo.includes(k.toLowerCase())){dc=v;cf=90;break}}if(dc==='Unknown'){for(const c of knownCustomers){if(lo.includes(c.toLowerCase())){dc=c;cf=85;break}}}
 // Fold the detected name onto the record that already exists, so a detected
-// "Silkroad" resolves to "Silk Road Motors" instead of forking a new
+// "Zelvaro" resolves to "Zelvaro Motors" instead of forking a new
 // customer. A near-miss gets a lower confidence and an explicit note.
 const _resolved=PE.canonicalCustomer(dc,Object.keys(customers||{}));
 if(_resolved&&_resolved!=='Unknown'&&_resolved!==dc){cf=Math.min(cf||70,70);dc=_resolved;}document.getElementById('customer').value=dc;const cb=document.getElementById('confidenceBadge');if(cf>=85)cb.innerHTML='<span class="confidence high">'+cf+'%</span>';else if(cf>=60)cb.innerHTML='<span class="confidence med">'+cf+'%</span>';else cb.innerHTML='';const dw=document.getElementById('dupeWarning');dw.innerHTML='';
@@ -1906,7 +1906,7 @@ function addCustomerAdmin(fieldId){
 }
 function renderParseHistory(){if(parseHistory.length===0){document.getElementById('parseHistory').style.display='none';return}document.getElementById('parseHistory').style.display='block';document.getElementById('historyList').innerHTML=parseHistory.slice(0,10).map(h=>'<div class="drill-item" onclick="document.getElementById(\'smartPaste\').value=\''+h.text.replace(/'/g,"\\'")+'\';parseSmart()"><div style="display:flex;justify-content:space-between"><strong>'+h.customer+'</strong><span style="color:var(--gray);font-size:10px">'+new Date(h.time).toLocaleString()+'</span></div><div style="font-size:11px;color:var(--gray)">'+h.intent+' | '+h.vinCount+' VIN(s)</div></div>').join('')}
 async function loadFromClipboard(){try{const t=await navigator.clipboard.readText();document.getElementById('smartPaste').value=t;showNotification('Pasted!','success')}catch(e){showNotification('Clipboard denied.','error')}}
-document.getElementById('caseForm').addEventListener('submit',function(e){e.preventDefault();if(_caseSubmitting){showNotification('The previous case is still saving.','info');return}const cu=document.getElementById('customer').value.trim()||'Unknown';const ct=document.getElementById('caseType').value;const tg=document.getElementById('targetGroup').value;const pr=document.getElementById('priority').value;let fu=document.getElementById('followUpDate').value;const dt=document.getElementById('caseDetails').value.trim();let va=['UNKNOWN'];const v=document.getElementById('vins').value.trim();if(v)va=[...new Set(v.split(',').map(x=>x.trim()).filter(x=>x))];const fees=[];if(document.getElementById('feeBL').checked)fees.push('BL Amend ($120)');if(document.getElementById('feeWrap').checked)fees.push('Wrapping ($80)');if(document.getElementById('feeMoisture').checked)fees.push('Moisture ($40)');if(document.getElementById('feeTitle').checked)fees.push('Title ($200)');const tgs=cleanTagList([...document.querySelectorAll('#caseTagSelector input[type=checkbox]:checked')].map(cb=>cb.value),24,40);if(!fu){const n=new Date();fu=new Date(n.getTime()-n.getTimezoneOffset()*60000).toISOString().slice(0,16)}
+document.getElementById('caseForm').addEventListener('submit',function(e){e.preventDefault();if(_caseSubmitting){showNotification('The previous case is still saving.','info');return}const cu=document.getElementById('customer').value.trim()||'Unknown';const ct=document.getElementById('caseType').value;const tg=document.getElementById('targetGroup').value;const pr=document.getElementById('priority').value;let fu=document.getElementById('followUpDate').value;const dt=document.getElementById('caseDetails').value.trim();let va=['UNKNOWN'];const v=document.getElementById('vins').value.trim();if(v)va=[...new Set(v.split(',').map(x=>x.trim()).filter(x=>x))];const fees=[];if(document.getElementById('feeBL').checked)fees.push('BL Amend ($120)');if(document.getElementById('feeWrap').checked)fees.push('Wrapping ($80)');if(document.getElementById('feeMoisture').checked)fees.push('Moisture ($40)');if(document.getElementById('feeTitle').checked)fees.push('Title fee');const tgs=cleanTagList([...document.querySelectorAll('#caseTagSelector input[type=checkbox]:checked')].map(cb=>cb.value),24,40);if(!fu){const n=new Date();fu=new Date(n.getTime()-n.getTimezoneOffset()*60000).toISOString().slice(0,16)}
 // Two cases created from one double-click used to be impossible to tell apart.
 // Block an identical open case from the same customer, type, note and VIN set
 // inside a two-minute window, and lock the form while the first save runs.
@@ -2136,13 +2136,14 @@ async function saveStoragePolicy(){
 var _noticeFreeDays=null;
 var _businessNoticeLoading=false;
 
+function titleFee(c){c=c||{};var nw=c.normalWeeks||2,uw=c.urgentWeeks||1,wk=function(n){return n+' week'+(Number(n)===1?'':'s')};return c.normalUsd?'$'+c.normalUsd+' normal ('+wk(nw)+') or $'+c.urgentUsd+' urgent ('+wk(uw)+')':'normal ('+wk(nw)+') or urgent ('+wk(uw)+'); fee set by your company'}
 function businessNoticeText(freeDays){
   var free=Math.max(0,Number(freeDays||0));
   var late=free+1;
   return '<div style="font-weight:700;margin-bottom:3px">Business rules - quote these correctly</div>'
-    +'<div><b>Storage:</b> the payment date is free day 1. The customer pays storage through day '+free+' (weekends and holidays skipped, business days only); storage after that belongs to the company and is counted in calendar days.</div>'
+    +'<div><b>Storage:</b> the payment date is free day 1. Example: the customer pays auction storage through free day '+free+' (business days); after that your company policy decides who pays.</div>'
     +'<div><b>Late payment:</b> late-payment charges start on day '+late+'.</div>'
-    +'<div><b>Non-exportable title:</b> ordering a new title costs <b>$300</b> normal (2 weeks) or <b>$350</b> urgent (1 week) - check the Titles tab before promising export.</div>';
+    +'<div><b>Non-exportable title:</b> ordering a new title: '+titleFee(typeof titleCharges!=='undefined'?titleCharges:null)+' - check the Titles tab before promising export.</div>';
 }
 
 async function renderBusinessNotice(force){
@@ -2194,7 +2195,7 @@ async function loadTitleCodes(force){
     if(!r.ok)throw new Error((d&&d.error)||'failed');
     titleExportable=Array.isArray(d.exportable)?d.exportable:[];
     titleNonExportable=Array.isArray(d.nonExportable)?d.nonExportable:[];
-    titleCharges=d.charges||{normalUsd:400,urgentUsd:450,normalWeeks:2,urgentWeeks:1};
+    titleCharges=d.charges||{normalUsd:null,urgentUsd:null,normalWeeks:2,urgentWeeks:1};
     titleNotes=Array.isArray(d.notes)?d.notes:[];
     titleUpdated=d.updated||'';
     titleLoaded=true;
@@ -2211,7 +2212,7 @@ function titleKey(s){
 function renderTitleCodes(){
   var list=document.getElementById('titleCodeList');
   if(!list)return;
-  var charges=titleCharges||{normalUsd:400,urgentUsd:450,normalWeeks:2,urgentWeeks:1};
+  var charges=titleCharges||{normalUsd:null,urgentUsd:null,normalWeeks:2,urgentWeeks:1};
   var q=titleKey(document.getElementById('titleSearch')?.value||'');
   var status=document.getElementById('titleStatus')?.value||'';
   var words=q?q.split(' ').filter(Boolean):[];
@@ -2246,8 +2247,8 @@ function renderTitleCodes(){
   }
   var free=(_noticeFreeDays==null?3:_noticeFreeDays);
   var chargeEl=document.getElementById('titleChargeNote');
-  if(chargeEl)chargeEl.innerHTML='<b>Non-exportable title:</b> ordering a new title costs <b>$'+charges.normalUsd+'</b> normal ('+charges.normalWeeks+' weeks) or <b>$'+charges.urgentUsd+'</b> urgent ('+charges.urgentWeeks+' week'+(Number(charges.urgentWeeks)===1?'':'s')+').'
-    +'<div style="margin-top:4px"><b>Storage:</b> payment date is free day 1; the customer pays through day '+free+' (business days), the company covers storage after that (calendar days). <b>Late payment:</b> starts day '+(Number(free)+1)+'.</div>'
+  if(chargeEl)chargeEl.innerHTML='<b>Non-exportable title:</b> ordering a new title: '+titleFee(charges)+'.'
+    +'<div style="margin-top:4px"><b>Storage:</b> payment date is free day 1; the customer pays through day '+free+' (business days); after that your company policy decides who pays. <b>Late payment:</b> starts day '+(Number(free)+1)+'.</div>'
     +'<span style="color:var(--gray)">This guide is not complete - always confirm with the auction.</span>';
   var cnt=document.getElementById('titleCount');
   if(cnt)cnt.textContent='Showing '+matched.length+' of '+(titleExportable.length+titleNonExportable.length)+' codes - '+titleExportable.length+' exportable, '+titleNonExportable.length+' non-exportable'+(titleUpdated?' - updated '+titleUpdated:'');
@@ -2264,7 +2265,7 @@ function renderTitleCodes(){
       verdict.innerHTML='<div class="card" style="padding:10px 14px;margin-bottom:10px;border-left:5px solid '+color+';background:'+bg+'">'
         +'<div style="font-size:10px;font-weight:800;letter-spacing:1px;color:'+color+'">'+(non?'NON-EXPORTABLE':'EXPORTABLE')+'</div>'
         +'<div style="font-family:monospace;font-size:16px;font-weight:700;margin:2px 0 4px;word-break:break-word">'+escH(top.e.code)+'</div>'
-        +(non?'<div style="font-size:12px;font-weight:600">New title order: $'+charges.normalUsd+' normal ('+charges.normalWeeks+' weeks) or $'+charges.urgentUsd+' urgent ('+charges.urgentWeeks+' week).</div>'
+        +(non?'<div style="font-size:12px;font-weight:600">New title order: '+titleFee(charges)+'.</div>'
              :'<div style="font-size:12px;font-weight:600">Can be exported'+(top.e.note?' - review the remark below.':'.')+'</div>')
         +(top.e.note?'<div style="font-size:11px;color:var(--gray);margin-top:2px">'+escH(top.e.note)+'</div>':'')
         +'<div style="font-size:10px;color:var(--gray);margin-top:4px">'+matched.length+' match'+(matched.length===1?'':'es')+' - press Enter to copy the top result.</div>'
@@ -2291,7 +2292,7 @@ function renderTitleCodes(){
   list.innerHTML=h;
   var notes=document.getElementById('titleNotes');
   if(notes)notes.innerHTML=(titleNotes.length?titleNotes.map(function(n){return '<div style="margin-bottom:4px">- '+escH(n)+'</div>'}).join(''):'')
-    +'<div style="margin-top:8px;font-size:11px;color:var(--gray)">Non-exportable processing: $'+charges.normalUsd+' normal ('+charges.normalWeeks+' weeks), $'+charges.urgentUsd+' urgent ('+charges.urgentWeeks+' week).</div>';
+    +'<div style="margin-top:8px;font-size:11px;color:var(--gray)">Non-exportable processing: '+titleFee(charges)+'.</div>';
 }
 
 function copyTopTitleCode(){
@@ -2308,7 +2309,7 @@ function copyTitleCode(status,id){
   var e=pool.filter(function(x){return Number(x.id)===Number(id)})[0];
   if(!e){showNotification('Title code not found.','error');return}
   var text=e.code+' - '+(status==='non-exportable'?'Non-exportable':'Exportable');
-  if(status==='non-exportable'&&titleCharges)text+='. New title order: $'+titleCharges.normalUsd+' normal ('+titleCharges.normalWeeks+' weeks) or $'+titleCharges.urgentUsd+' urgent ('+titleCharges.urgentWeeks+' week).';
+  if(status==='non-exportable'&&titleCharges)text+='. New title order: '+titleFee(titleCharges)+'.';
   if(e.note)text+=' Note: '+e.note;
   var done=function(){showNotification('Title code copied.','success')};
   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done).catch(function(){_copyFallback(text,done)});
@@ -3762,7 +3763,7 @@ function speedParse(text){
     var warn='';
     
     // Find customer, then fold onto the existing record through the pattern
-    // engine so a detected "Silkroad" resolves to "Silk Road Motors".
+    // engine so a detected "Zelvaro" resolves to "Zelvaro Motors".
     var customer='Unknown';
     var lo=text.toLowerCase();
     for(var k in customerAliases){
