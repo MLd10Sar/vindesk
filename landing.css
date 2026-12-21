@@ -197,3 +197,9 @@ body:has(#loginOverlay:not([style*="none"])) #vd-banner { display: none !importa
   .vd-stamp { right: -4px; top: -26px; font-size: 14px; }
   .vd-ticket dl { column-gap: 18px; }
 }
+
+/* ---- app pages: leave room for the fixed demo banner (its height is set by demo-api.js) ---- */
+body { padding-bottom: var(--vd-banner-h, 0px); }
+.sidebar { height: calc(100vh - var(--vd-banner-h, 0px)); }
+#reminderPanel { bottom: calc(20px + var(--vd-banner-h, 0px)) !important; } /* its bottom is set inline */
+@media (max-width: 980px) { .sidebar { height: auto; } }

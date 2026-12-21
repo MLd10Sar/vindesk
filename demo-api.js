@@ -464,6 +464,11 @@
       'padding:4px 10px;font-weight:600;cursor:pointer">Reset demo</button>';
     document.body.appendChild(b);
     document.getElementById('vd-reset').onclick = window.vindeskResetDemo;
+    // the app keeps room for the banner, so Sign out and page bottoms are never hidden under it
+    var root = document.documentElement;
+    var fit = function () { root.style.setProperty('--vd-banner-h', (b.offsetHeight || 0) + 'px'); };
+    fit();
+    if (window.ResizeObserver) new ResizeObserver(fit).observe(b); else window.addEventListener('resize', fit);
   }
   function accounts() {   // a demo account button fills the sign-in form and moves focus to "Sign in"
     var btns = document.querySelectorAll('.vd-acct');
