@@ -465,6 +465,20 @@
     document.body.appendChild(b);
     document.getElementById('vd-reset').onclick = window.vindeskResetDemo;
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', banner); else banner();
+  function accounts() {   // a demo account button fills the sign-in form and moves focus to "Sign in"
+    var btns = document.querySelectorAll('.vd-acct');
+    Array.prototype.forEach.call(btns, function (b) {
+      b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function () {
+        Array.prototype.forEach.call(btns, function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        document.getElementById('loginUser').value = b.dataset.user;
+        document.getElementById('loginPin').value = b.dataset.pin;
+        var err = document.getElementById('loginError'); if (err) err.textContent = '';
+        document.querySelector('.vd-landing .login-sub').focus();
+      });
+    });
+  }
+  function onReady() { banner(); accounts(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', onReady); else onReady();
   load();
 })();
