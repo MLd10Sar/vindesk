@@ -27,9 +27,8 @@ Your changes are saved only in your own browser; **Reset demo** at the bottom re
 
 ## How the demo works
 
-There is no server. The same Python program that runs the desktop version is started inside your
-browser with [Pyodide](https://pyodide.org) the first time the page opens (about 10 MB, cached
-after that). All customers, vehicles, cases, prices and policies in the demo are invented.
+There is no server. A small script in the page answers the app the same way the desktop server
+does, so it opens instantly and works offline once loaded. All customers, vehicles, cases, prices and policies in the demo are invented.
 
 ## The full version
 
