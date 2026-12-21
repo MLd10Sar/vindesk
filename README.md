@@ -4,6 +4,10 @@
 
 **[Open the live demo](https://mld10sar.github.io/vindesk/)** · sample data only · nothing to install
 
+[![Watch the 22-second VINdesk promo](media/vindesk-thumbnail.jpg)](media/vindesk-promo-16x9.mp4)
+
+▶ **Watch the promo:** [16:9 version](media/vindesk-promo-16x9.mp4) · [vertical version for phones](media/vindesk-promo-vertical.mp4)
+
 Customer questions arrive all day in WhatsApp groups: *"Did you get my payment?"*, *"When is my
 car loaded?"*, *"Where is the title?"* VINdesk turns each one into a tracked case with an owner, a
 follow-up date and a timer, sends it to the right department, and shows managers what is waiting
