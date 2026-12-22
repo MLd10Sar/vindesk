@@ -448,7 +448,7 @@
   window.vindeskResetDemo = function () {
     if (!confirm('Reset the demo? All changes you made in this browser are removed.')) return;
     localStorage.removeItem(KEY);
-    Object.keys(localStorage).forEach(function (k) { if (/^crm/.test(k)) localStorage.removeItem(k); });
+    Object.keys(localStorage).forEach(function (k) { if (/^(crm|vindesk_)/.test(k)) localStorage.removeItem(k); });
     location.reload();
   };
 

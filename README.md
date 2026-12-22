@@ -17,6 +17,7 @@ and why.
 
 | Area | What it does |
 | --- | --- |
+| **Deadlines** | Payment and free-storage countdowns for every car won at Copart, IAAI or Manheim, with the fees avoided this month; auction rules are editable |
 | **Action** | The day's work queue, sorted by urgency: overdue follow-ups, cases waiting too long, cases with no owner |
 | **Parser** | Paste a customer's WhatsApp message; it finds the customer, the VIN (with check-digit validation) and the request type, and suggests the department |
 | **Customers & vehicles** | Every customer, their vehicles by VIN, and the full case history per car |
